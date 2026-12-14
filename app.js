@@ -272,16 +272,16 @@
 
     const base = Object.entries(fy.computed.baseline_quarters).map(([q, n]) => `${qLabel(q)} ${fmt(n)}`).join(", ");
     methodNote(
-      "Shoot days are FilmLA's count of on-location production days in the areas it serves; sound-stage work is not included. ",
+      "Shoot days are FilmLA's count of on-location production days in the areas it serves; sound-stage work isn't included. ",
       `The five-year figure compares a quarter with the average of the same quarter over the previous five years. FilmLA published ${pct(fy.published.pct_vs_avg)} for ${qLabel(fy.published.quarter)}. `,
-      `For ${qLabel(fy.computed.quarter)} this page computes ${pct(fy.computed.pct_vs_avg)} against an average of ${fmt(Math.round(fy.computed.baseline_avg))} (${base}); this figure is not published by FilmLA. `,
+      `For ${qLabel(fy.computed.quarter)} this page computes ${pct(fy.computed.pct_vs_avg)} against an average of ${fmt(Math.round(fy.computed.baseline_avg))} (${base}); FilmLA hasn't published this figure. `,
       "2021 and 2022 values: ",
       link(fy.computed.source_url, "FilmLA 2024 Q4/YTD report"),
       "."
     );
 
     const takeaways = [
-      "The decline continued after the 2023 strikes and the 2025 tax-credit expansion; commercials, which do not qualify for the credit, fell most.",
+      "The decline continued after the 2023 strikes and the 2025 tax-credit expansion; commercials, which don't qualify for the credit, fell most.",
       `Small "Other" shoots (stills, student films, documentaries, online content) are the largest category, so a low-impact permit path would reach the most shoots.`,
     ];
     const ul = el("takeaways");
@@ -402,7 +402,7 @@
     methodNote(
       `West Hollywood: each distinct permit number is counted once (${fmt(permits.size)} in total) and dated by its earliest listed date. `,
       `${excluded} permits with no date, or a date outside 2017–${snapYear}, are left out. `,
-      "The dataset does not say whether this date is the filming date or the issue date. ",
+      "The dataset doesn't say whether this date is the filming date or the issue date. ",
       'Streets come from the address field; entries without a street number, such as "All Commercial Areas", are left out.'
     );
 
@@ -631,7 +631,7 @@
     window.Chart = function () {};
     document.querySelector("main").insertAdjacentHTML(
       "afterbegin",
-      '<p class="banner">Charts need Chart.js from cdn.jsdelivr.net, which did not load. Tables and text still work.</p>'
+      `<p class="banner">Charts need Chart.js from cdn.jsdelivr.net, which didn't load. Tables and text still work.</p>`
     );
   }
   renderProduction(DATA.filmla);
