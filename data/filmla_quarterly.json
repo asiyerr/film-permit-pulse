@@ -1,0 +1,51 @@
+{
+  "description": "Quarterly on-location shoot days in the jurisdictions FilmLA serves (Greater Los Angeles). One Shoot Day is one crew's permission to film at one or more locations during a 24-hour period. Excludes certified sound stages.",
+  "publisher": "FilmLA Research (FilmLA Foundation)",
+  "index_url": "https://filmla.com/research/",
+  "quarters": [
+    {"quarter": "2023-Q1", "shoot_days": 7476, "source_title": "FilmLA news release, Q1 2023 (Apr 19, 2023)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-2023-Q1-Production-Report.pdf"},
+    {"quarter": "2023-Q2", "shoot_days": 6566, "source_title": "FilmLA news release, Q2 2023 (Jul 19, 2023)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-071923_Q2_2023.pdf"},
+    {"quarter": "2023-Q3", "shoot_days": 5311, "source_title": "FilmLA news release, Q3 2023 (Oct 17, 2023)", "source_url": "https://filmla.com/wp-content/uploads/2023-Q3-FilmLA-News-Release-10-16-23_v4.pdf"},
+    {"quarter": "2023-Q4", "shoot_days": 5520, "source_title": "FilmLA news release, Q4 2023 (Jan 16, 2024)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-011624_q42023report.pdf"},
+    {"quarter": "2024-Q1", "shoot_days": 6823, "source_title": "FilmLA news release, Q1 2024 (Apr 18, 2024)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-041824-Production-Report_Q1_2024.pdf"},
+    {"quarter": "2024-Q2", "shoot_days": 5749, "source_title": "FilmLA news release, Q2 2024 (Jul 17, 2024)", "source_url": "https://filmla.com/wp-content/uploads/Q2-2024-Research-FilmLA-News-Release.pdf"},
+    {"quarter": "2024-Q3", "shoot_days": 5048, "source_title": "FilmLA news release, Q3 2024", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release_2024_Q3_Los_Angeles_Production_Report.pdf"},
+    {"quarter": "2024-Q4", "shoot_days": 5860, "source_title": "FilmLA news release, Q4/YTD 2024 (Jan 15, 2025)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-011525-2024-Q4-YTD.pdf"},
+    {"quarter": "2025-Q1", "shoot_days": 5295, "source_title": "FilmLA report, Q1 2025 (Apr 14, 2025)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA_Q1_2025_Report_041425.pdf"},
+    {"quarter": "2025-Q2", "shoot_days": 5394, "source_title": "FilmLA news release, Q2 2025 (Jul 22, 2025)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-Q2-News_Release_7.22.2025.pdf"},
+    {"quarter": "2025-Q3", "shoot_days": 4380, "source_title": "FilmLA news release, Q3 2025 (Oct 14, 2025)", "source_url": "https://filmla.com/wp-content/uploads/Q3-2025-production-report-FilmLA-News-Release-101425.pdf"},
+    {"quarter": "2025-Q4", "shoot_days": 4625, "source_title": "FilmLA Research, Q4/YTD 2025 report", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-research-Q4-YTD-2025-report.pdf"},
+    {"quarter": "2026-Q1", "shoot_days": 5121, "source_title": "FilmLA Research update, Q1 2026 (Apr 28, 2026)", "source_url": "https://filmla.com/encouraging-signs-for-la-area-filming-as-select-production-categories-begin-trending-upward/"},
+    {"quarter": "2026-Q2", "shoot_days": 4711, "source_title": "FilmLA news release, Q2 2026 (Jul 23, 2026)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-Q2-2026-LA-Production-Report.pdf"},
+    {"quarter": "2026-Q3", "shoot_days": 4171, "source_title": "FilmLA Q3 report (Oct 21, 2026)", "source_url": "https://filmla.com/filmla-q3-report-tax-credit-projects-now-make-up-40-percent-of-scripted-on-location-filming-in-los-angeles-nearly-double-last-years-share/"}
+  ],
+  "latest_breakdown": {
+    "quarter": "2026-Q3",
+    "compare_quarter": "2025-Q3",
+    "source_title": "FilmLA Q3 report (Oct 21, 2026)",
+    "source_url": "https://filmla.com/filmla-q3-report-tax-credit-projects-now-make-up-40-percent-of-scripted-on-location-filming-in-los-angeles-nearly-double-last-years-share/",
+    "categories": [
+      {"category": "Feature", "shoot_days": 533, "prior_year": 522},
+      {"category": "Television", "shoot_days": 1400, "prior_year": 1441},
+      {"category": "Commercials", "shoot_days": 562, "prior_year": 668},
+      {"category": "Other", "shoot_days": 1676, "prior_year": 1749}
+    ]
+  },
+  "five_year": {
+    "method": "FilmLA compares a quarter with the average of the same quarter over the previous five years. Reproduced here for Q2 2026 (published -35.9%) using Q2 of 2021-2025, then applied to Q3 2026.",
+    "published": {
+      "quarter": "2026-Q2",
+      "pct_vs_avg": -35.9,
+      "source_title": "FilmLA news release, Q2 2026 (Jul 23, 2026)",
+      "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-Q2-2026-LA-Production-Report.pdf"
+    },
+    "computed": {
+      "quarter": "2026-Q3",
+      "baseline_quarters": {"2021-Q3": 10127, "2022-Q3": 9066, "2023-Q3": 5311, "2024-Q3": 5048, "2025-Q3": 4380},
+      "baseline_avg": 6786.4,
+      "pct_vs_avg": -38.5,
+      "note": "Computed by this prototype, not published by FilmLA. 2021 and 2022 values come from FilmLA's annual shoot-day table in the Q4/YTD 2024 report.",
+      "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-011525-2024-Q4-YTD.pdf"
+    }
+  }
+}

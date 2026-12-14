@@ -1,0 +1,6554 @@
+{
+ "synthetic": true,
+ "notice": "Synthetic data for illustration. The City of LA does not currently publish permit-level timing data.",
+ "seed": 2026,
+ "as_of": "2026-12-11",
+ "units": "calendar days",
+ "permits": [
+  {
+   "permit_id": "SYN-26132",
+   "category": "Television",
+   "submitted": "2026-07-03",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-03",
+     "end": "2026-07-05"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-05",
+     "end": "2026-07-09"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-05",
+     "end": "2026-07-09"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-05",
+     "end": "2026-07-08"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-05",
+     "end": "2026-07-11"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26041",
+   "category": "Commercial",
+   "submitted": "2026-07-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-06",
+     "end": "2026-07-07"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-07",
+     "end": "2026-07-08"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-07-07",
+     "end": "2026-07-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-07",
+     "end": "2026-07-09"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26135",
+   "category": "Commercial",
+   "submitted": "2026-07-08",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-08",
+     "end": "2026-07-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-09",
+     "end": "2026-07-13"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-09",
+     "end": "2026-07-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-09",
+     "end": "2026-07-12"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26035",
+   "category": "Television",
+   "submitted": "2026-07-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-09",
+     "end": "2026-07-10"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-10",
+     "end": "2026-07-13"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-07-10",
+     "end": "2026-07-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-10",
+     "end": "2026-07-12"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26091",
+   "category": "Other",
+   "submitted": "2026-07-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-09",
+     "end": "2026-07-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-10",
+     "end": "2026-07-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-10",
+     "end": "2026-07-15"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-15",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26149",
+   "category": "Feature",
+   "submitted": "2026-07-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-10",
+     "end": "2026-07-12"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-12",
+     "end": "2026-07-16"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-07-12",
+     "end": "2026-07-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-12",
+     "end": "2026-07-18"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26171",
+   "category": "Commercial",
+   "submitted": "2026-07-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-10",
+     "end": "2026-07-11"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-11",
+     "end": "2026-07-13"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-11",
+     "end": "2026-07-14"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-14",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26080",
+   "category": "Other",
+   "submitted": "2026-07-11",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-11",
+     "end": "2026-07-13"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-13",
+     "end": "2026-07-20"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-13",
+     "end": "2026-07-14"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-13",
+     "end": "2026-07-20"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-20",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26183",
+   "category": "Commercial",
+   "submitted": "2026-07-11",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-11",
+     "end": "2026-07-12"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-12",
+     "end": "2026-07-15"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-12",
+     "end": "2026-07-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-12",
+     "end": "2026-07-16"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26144",
+   "category": "Feature",
+   "submitted": "2026-07-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-12",
+     "end": "2026-07-13"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-13",
+     "end": "2026-07-17"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-13",
+     "end": "2026-07-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-13",
+     "end": "2026-07-20"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-20",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26177",
+   "category": "Other",
+   "submitted": "2026-07-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-13",
+     "end": "2026-07-14"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-14",
+     "end": "2026-07-15"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-14",
+     "end": "2026-07-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-14",
+     "end": "2026-07-18"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26085",
+   "category": "Other",
+   "submitted": "2026-07-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-15",
+     "end": "2026-07-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-16",
+     "end": "2026-07-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-16",
+     "end": "2026-07-19"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-20",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26201",
+   "category": "Still Photo",
+   "submitted": "2026-07-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-15",
+     "end": "2026-07-16"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-16",
+     "end": "2026-07-18"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-19",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26055",
+   "category": "Commercial",
+   "submitted": "2026-07-16",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-16",
+     "end": "2026-07-18"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-18",
+     "end": "2026-07-19"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-18",
+     "end": "2026-07-22"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-23",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26110",
+   "category": "Feature",
+   "submitted": "2026-07-16",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-16",
+     "end": "2026-07-17"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-17",
+     "end": "2026-07-20"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-17",
+     "end": "2026-07-19"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-17",
+     "end": "2026-07-21"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-21",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26058",
+   "category": "Television",
+   "submitted": "2026-07-17",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-17",
+     "end": "2026-07-18"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-18",
+     "end": "2026-07-22"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-18",
+     "end": "2026-07-20"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-18",
+     "end": "2026-07-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-18",
+     "end": "2026-07-20"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26051",
+   "category": "Commercial",
+   "submitted": "2026-07-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-18",
+     "end": "2026-07-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-19",
+     "end": "2026-07-22"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-19",
+     "end": "2026-07-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-19",
+     "end": "2026-07-21"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26025",
+   "category": "Other",
+   "submitted": "2026-07-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-19",
+     "end": "2026-07-20"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-20",
+     "end": "2026-07-23"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-20",
+     "end": "2026-07-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-20",
+     "end": "2026-07-25"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-25",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26106",
+   "category": "Commercial",
+   "submitted": "2026-07-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-19",
+     "end": "2026-07-20"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-20",
+     "end": "2026-07-23"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-20",
+     "end": "2026-07-23"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-23",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26108",
+   "category": "Commercial",
+   "submitted": "2026-07-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-19",
+     "end": "2026-07-21"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-21",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-21",
+     "end": "2026-07-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-21",
+     "end": "2026-07-23"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-27",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26079",
+   "category": "Other",
+   "submitted": "2026-07-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-20",
+     "end": "2026-07-22"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-22",
+     "end": "2026-07-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-22",
+     "end": "2026-08-04"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26139",
+   "category": "Other",
+   "submitted": "2026-07-22",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-22",
+     "end": "2026-07-23"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-23",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-23",
+     "end": "2026-07-27"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-27",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26147",
+   "category": "Television",
+   "submitted": "2026-07-22",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-22",
+     "end": "2026-07-23"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-23",
+     "end": "2026-07-26"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-23",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-07-23",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-23",
+     "end": "2026-07-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-28",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26185",
+   "category": "Commercial",
+   "submitted": "2026-07-22",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-22",
+     "end": "2026-07-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-24",
+     "end": "2026-07-25"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-24",
+     "end": "2026-07-25"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-24",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-24",
+     "end": "2026-07-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-27",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26100",
+   "category": "Feature",
+   "submitted": "2026-07-23",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-23",
+     "end": "2026-07-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-24",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-07-24",
+     "end": "2026-08-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-24",
+     "end": "2026-07-27"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26219",
+   "category": "Television",
+   "submitted": "2026-07-23",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-23",
+     "end": "2026-07-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-24",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-24",
+     "end": "2026-07-26"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-07-24",
+     "end": "2026-07-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-24",
+     "end": "2026-07-28"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26037",
+   "category": "Other",
+   "submitted": "2026-07-24",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-24",
+     "end": "2026-07-25"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-25",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-07-25",
+     "end": "2026-07-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-25",
+     "end": "2026-07-28"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-07-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26083",
+   "category": "Television",
+   "submitted": "2026-07-24",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-24",
+     "end": "2026-07-25"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-25",
+     "end": "2026-07-27"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-25",
+     "end": "2026-07-29"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26072",
+   "category": "Other",
+   "submitted": "2026-07-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-25",
+     "end": "2026-07-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-26",
+     "end": "2026-07-30"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-26",
+     "end": "2026-07-30"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-26",
+     "end": "2026-07-28"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-07-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26161",
+   "category": "Television",
+   "submitted": "2026-07-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-29",
+     "end": "2026-07-30"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-30",
+     "end": "2026-08-03"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-07-30",
+     "end": "2026-08-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-30",
+     "end": "2026-08-01"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-03",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26169",
+   "category": "Still Photo",
+   "submitted": "2026-07-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-07-29",
+     "end": "2026-07-30"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-07-30",
+     "end": "2026-08-05"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-07-30",
+     "end": "2026-08-04"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-07-30",
+     "end": "2026-08-03"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-05",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26044",
+   "category": "Other",
+   "submitted": "2026-08-01",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-01",
+     "end": "2026-08-03"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-03",
+     "end": "2026-08-05"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-03",
+     "end": "2026-08-22"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26181",
+   "category": "Television",
+   "submitted": "2026-08-01",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-01",
+     "end": "2026-08-02"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-02",
+     "end": "2026-08-05"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-02",
+     "end": "2026-08-06"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-06",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26146",
+   "category": "Still Photo",
+   "submitted": "2026-08-02",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-02",
+     "end": "2026-08-03"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-03",
+     "end": "2026-08-06"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-03",
+     "end": "2026-08-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-03",
+     "end": "2026-08-06"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26165",
+   "category": "Other",
+   "submitted": "2026-08-02",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-02",
+     "end": "2026-08-04"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-04",
+     "end": "2026-08-07"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-04",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-04",
+     "end": "2026-08-07"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26059",
+   "category": "Still Photo",
+   "submitted": "2026-08-03",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-03",
+     "end": "2026-08-04"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-04",
+     "end": "2026-08-08"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-04",
+     "end": "2026-08-07"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-04",
+     "end": "2026-08-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-04",
+     "end": "2026-08-08"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-09",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26008",
+   "category": "Still Photo",
+   "submitted": "2026-08-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-04",
+     "end": "2026-08-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-06",
+     "end": "2026-08-08"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-06",
+     "end": "2026-08-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-06",
+     "end": "2026-08-10"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26170",
+   "category": "Commercial",
+   "submitted": "2026-08-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-04",
+     "end": "2026-08-05"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-05",
+     "end": "2026-08-09"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-05",
+     "end": "2026-08-07"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-05",
+     "end": "2026-08-09"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-10",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26086",
+   "category": "Still Photo",
+   "submitted": "2026-08-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-05",
+     "end": "2026-08-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-06",
+     "end": "2026-08-08"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-06",
+     "end": "2026-08-08"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-09",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26004",
+   "category": "Commercial",
+   "submitted": "2026-08-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-06",
+     "end": "2026-08-07"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-07",
+     "end": "2026-08-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-07",
+     "end": "2026-08-11"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26060",
+   "category": "Television",
+   "submitted": "2026-08-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-06",
+     "end": "2026-08-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-08",
+     "end": "2026-08-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-08",
+     "end": "2026-08-11"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-12",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26189",
+   "category": "Television",
+   "submitted": "2026-08-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-07",
+     "end": "2026-08-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-08",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-08",
+     "end": "2026-08-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-08",
+     "end": "2026-08-11"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26125",
+   "category": "Still Photo",
+   "submitted": "2026-08-08",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-08",
+     "end": "2026-08-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-09",
+     "end": "2026-08-11"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-12",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26027",
+   "category": "Commercial",
+   "submitted": "2026-08-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-09",
+     "end": "2026-08-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-10",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-10",
+     "end": "2026-08-13"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-10",
+     "end": "2026-08-14"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-10",
+     "end": "2026-08-14"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-10",
+     "end": "2026-08-17"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-17",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26160",
+   "category": "Feature",
+   "submitted": "2026-08-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-09",
+     "end": "2026-08-10"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-10",
+     "end": "2026-08-14"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-10",
+     "end": "2026-08-14"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-10",
+     "end": "2026-08-13"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-15",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26200",
+   "category": "Television",
+   "submitted": "2026-08-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-09",
+     "end": "2026-08-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-10",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-10",
+     "end": "2026-08-14"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-15",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26023",
+   "category": "Other",
+   "submitted": "2026-08-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-10",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-12",
+     "end": "2026-08-14"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-12",
+     "end": "2026-08-13"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-12",
+     "end": "2026-08-15"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-12",
+     "end": "2026-08-19"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-12",
+     "end": "2026-08-16"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-19",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26057",
+   "category": "Other",
+   "submitted": "2026-08-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-10",
+     "end": "2026-08-11"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-11",
+     "end": "2026-08-16"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-11",
+     "end": "2026-08-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-11",
+     "end": "2026-08-14"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26190",
+   "category": "Television",
+   "submitted": "2026-08-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-10",
+     "end": "2026-08-11"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-11",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-11",
+     "end": "2026-08-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-11",
+     "end": "2026-08-14"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26142",
+   "category": "Commercial",
+   "submitted": "2026-08-11",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-11",
+     "end": "2026-08-12"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-12",
+     "end": "2026-08-18"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-12",
+     "end": "2026-08-16"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-12",
+     "end": "2026-08-16"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26167",
+   "category": "Commercial",
+   "submitted": "2026-08-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-12",
+     "end": "2026-08-13"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-13",
+     "end": "2026-08-17"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-13",
+     "end": "2026-08-15"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-17",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26045",
+   "category": "Television",
+   "submitted": "2026-08-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-13",
+     "end": "2026-08-15"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-15",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-15",
+     "end": "2026-08-16"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-15",
+     "end": "2026-08-19"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-15",
+     "end": "2026-08-17"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-21",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26046",
+   "category": "Television",
+   "submitted": "2026-08-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-13",
+     "end": "2026-08-15"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-15",
+     "end": "2026-08-23"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-15",
+     "end": "2026-08-19"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-15",
+     "end": "2026-08-17"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-23",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26172",
+   "category": "Other",
+   "submitted": "2026-08-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-13",
+     "end": "2026-08-14"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-14",
+     "end": "2026-08-17"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-14",
+     "end": "2026-08-18"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26087",
+   "category": "Still Photo",
+   "submitted": "2026-08-14",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-14",
+     "end": "2026-08-15"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-15",
+     "end": "2026-08-17"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-15",
+     "end": "2026-08-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-15",
+     "end": "2026-08-17"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-19",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26089",
+   "category": "Commercial",
+   "submitted": "2026-08-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-15",
+     "end": "2026-08-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-16",
+     "end": "2026-08-20"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-16",
+     "end": "2026-08-18"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-16",
+     "end": "2026-08-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-16",
+     "end": "2026-08-22"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26105",
+   "category": "Television",
+   "submitted": "2026-08-16",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-16",
+     "end": "2026-08-17"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-17",
+     "end": "2026-08-19"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-17",
+     "end": "2026-08-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-17",
+     "end": "2026-08-19"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-25",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26112",
+   "category": "Still Photo",
+   "submitted": "2026-08-16",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-16",
+     "end": "2026-08-18"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-18",
+     "end": "2026-08-28"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-18",
+     "end": "2026-08-20"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-18",
+     "end": "2026-08-27"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-28",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26145",
+   "category": "Other",
+   "submitted": "2026-08-16",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-16",
+     "end": "2026-08-17"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-17",
+     "end": "2026-08-18"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-17",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-17",
+     "end": "2026-08-21"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-21",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26011",
+   "category": "Commercial",
+   "submitted": "2026-08-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-18",
+     "end": "2026-08-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-19",
+     "end": "2026-08-20"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-19",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-19",
+     "end": "2026-08-22"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26084",
+   "category": "Television",
+   "submitted": "2026-08-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-18",
+     "end": "2026-08-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-19",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-19",
+     "end": "2026-08-23"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-19",
+     "end": "2026-08-23"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-19",
+     "end": "2026-08-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-19",
+     "end": "2026-08-22"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-26",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26137",
+   "category": "Commercial",
+   "submitted": "2026-08-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-18",
+     "end": "2026-08-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-19",
+     "end": "2026-08-23"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-19",
+     "end": "2026-08-23"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-19",
+     "end": "2026-08-21"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26193",
+   "category": "Other",
+   "submitted": "2026-08-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-18",
+     "end": "2026-08-20"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-20",
+     "end": "2026-08-22"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-20",
+     "end": "2026-08-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-20",
+     "end": "2026-08-22"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26068",
+   "category": "Feature",
+   "submitted": "2026-08-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-19",
+     "end": "2026-08-20"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-20",
+     "end": "2026-08-23"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-20",
+     "end": "2026-08-22"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-23",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26082",
+   "category": "Television",
+   "submitted": "2026-08-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-20",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-21",
+     "end": "2026-08-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-21",
+     "end": "2026-08-23"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26184",
+   "category": "Feature",
+   "submitted": "2026-08-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-20",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-21",
+     "end": "2026-08-24"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-21",
+     "end": "2026-08-25"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-21",
+     "end": "2026-09-05"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-21",
+     "end": "2026-08-23"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-06",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26188",
+   "category": "Commercial",
+   "submitted": "2026-08-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-20",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-21",
+     "end": "2026-08-27"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-21",
+     "end": "2026-08-25"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-21",
+     "end": "2026-08-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-21",
+     "end": "2026-08-25"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-27",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26204",
+   "category": "Television",
+   "submitted": "2026-08-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-20",
+     "end": "2026-08-21"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-21",
+     "end": "2026-08-24"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26021",
+   "category": "Commercial",
+   "submitted": "2026-08-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-21",
+     "end": "2026-08-22"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-22",
+     "end": "2026-08-26"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-22",
+     "end": "2026-08-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-22",
+     "end": "2026-08-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26148",
+   "category": "Commercial",
+   "submitted": "2026-08-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-21",
+     "end": "2026-08-22"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-22",
+     "end": "2026-08-23"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-22",
+     "end": "2026-08-25"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-25",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26124",
+   "category": "Other",
+   "submitted": "2026-08-22",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-22",
+     "end": "2026-08-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-24",
+     "end": "2026-08-27"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-24",
+     "end": "2026-08-31"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-24",
+     "end": "2026-08-28"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-08-31",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26030",
+   "category": "Commercial",
+   "submitted": "2026-08-23",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-23",
+     "end": "2026-08-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-24",
+     "end": "2026-08-30"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-24",
+     "end": "2026-08-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-24",
+     "end": "2026-08-28"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-08-31",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26192",
+   "category": "Commercial",
+   "submitted": "2026-08-26",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-26",
+     "end": "2026-08-28"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-28",
+     "end": "2026-08-30"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-28",
+     "end": "2026-09-01"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-28",
+     "end": "2026-09-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-28",
+     "end": "2026-08-31"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-03",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26026",
+   "category": "Television",
+   "submitted": "2026-08-27",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-27",
+     "end": "2026-08-28"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-28",
+     "end": "2026-08-31"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-28",
+     "end": "2026-08-31"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-28",
+     "end": "2026-08-31"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-01",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26077",
+   "category": "Television",
+   "submitted": "2026-08-27",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-27",
+     "end": "2026-08-28"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-28",
+     "end": "2026-09-01"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-28",
+     "end": "2026-08-31"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-28",
+     "end": "2026-08-31"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-28",
+     "end": "2026-09-01"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-01",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26065",
+   "category": "Other",
+   "submitted": "2026-08-28",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-28",
+     "end": "2026-08-29"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-29",
+     "end": "2026-08-30"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-29",
+     "end": "2026-09-07"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-29",
+     "end": "2026-09-04"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-29",
+     "end": "2026-09-01"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-07",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26094",
+   "category": "Feature",
+   "submitted": "2026-08-28",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-28",
+     "end": "2026-08-29"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-29",
+     "end": "2026-09-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-29",
+     "end": "2026-09-02"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26180",
+   "category": "Television",
+   "submitted": "2026-08-28",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-28",
+     "end": "2026-08-29"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-29",
+     "end": "2026-09-01"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-29",
+     "end": "2026-08-30"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-29",
+     "end": "2026-09-01"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-08-29",
+     "end": "2026-09-02"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-29",
+     "end": "2026-09-02"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-02",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26138",
+   "category": "Other",
+   "submitted": "2026-08-30",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-30",
+     "end": "2026-08-31"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-08-31",
+     "end": "2026-09-02"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-08-31",
+     "end": "2026-09-03"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-08-31",
+     "end": "2026-09-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-08-31",
+     "end": "2026-09-03"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-03",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26076",
+   "category": "Still Photo",
+   "submitted": "2026-08-31",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-31",
+     "end": "2026-09-02"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-02",
+     "end": "2026-09-06"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-06",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26209",
+   "category": "Feature",
+   "submitted": "2026-08-31",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-08-31",
+     "end": "2026-09-02"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-02",
+     "end": "2026-09-11"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-02",
+     "end": "2026-09-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-02",
+     "end": "2026-09-05"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26109",
+   "category": "Still Photo",
+   "submitted": "2026-09-02",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-02",
+     "end": "2026-09-04"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-04",
+     "end": "2026-09-06"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-04",
+     "end": "2026-09-07"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-04",
+     "end": "2026-09-08"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-09",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26123",
+   "category": "Commercial",
+   "submitted": "2026-09-03",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-03",
+     "end": "2026-09-04"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-04",
+     "end": "2026-09-05"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-04",
+     "end": "2026-09-06"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-04",
+     "end": "2026-09-06"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-07",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26073",
+   "category": "Television",
+   "submitted": "2026-09-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-04",
+     "end": "2026-09-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-06",
+     "end": "2026-09-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-06",
+     "end": "2026-09-09"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-10",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26175",
+   "category": "Commercial",
+   "submitted": "2026-09-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-04",
+     "end": "2026-09-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-06",
+     "end": "2026-09-07"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-06",
+     "end": "2026-09-10"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-06",
+     "end": "2026-09-14"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-06",
+     "end": "2026-09-09"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-14",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26003",
+   "category": "Other",
+   "submitted": "2026-09-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-05",
+     "end": "2026-09-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-06",
+     "end": "2026-09-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-06",
+     "end": "2026-09-10"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26012",
+   "category": "Commercial",
+   "submitted": "2026-09-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-06",
+     "end": "2026-09-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-07",
+     "end": "2026-09-11"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-07",
+     "end": "2026-09-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-07",
+     "end": "2026-09-11"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-12",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26203",
+   "category": "Other",
+   "submitted": "2026-09-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-06",
+     "end": "2026-09-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-08",
+     "end": "2026-09-09"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-08",
+     "end": "2026-09-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-08",
+     "end": "2026-09-11"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-12",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26014",
+   "category": "Television",
+   "submitted": "2026-09-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-07",
+     "end": "2026-09-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-09",
+     "end": "2026-09-10"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-09",
+     "end": "2026-09-11"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-09",
+     "end": "2026-09-13"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-09",
+     "end": "2026-09-12"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26107",
+   "category": "Commercial",
+   "submitted": "2026-09-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-07",
+     "end": "2026-09-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-09",
+     "end": "2026-09-10"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-09",
+     "end": "2026-09-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-09",
+     "end": "2026-09-13"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-15",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26178",
+   "category": "Other",
+   "submitted": "2026-09-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-07",
+     "end": "2026-09-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-08",
+     "end": "2026-09-09"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-08",
+     "end": "2026-09-10"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-08",
+     "end": "2026-09-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-08",
+     "end": "2026-09-16"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26052",
+   "category": "Other",
+   "submitted": "2026-09-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-09",
+     "end": "2026-09-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-10",
+     "end": "2026-09-13"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26078",
+   "category": "Television",
+   "submitted": "2026-09-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-10",
+     "end": "2026-09-11"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-11",
+     "end": "2026-09-13"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-11",
+     "end": "2026-09-13"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-11",
+     "end": "2026-09-17"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-11",
+     "end": "2026-09-14"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26071",
+   "category": "Commercial",
+   "submitted": "2026-09-11",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-11",
+     "end": "2026-09-12"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-12",
+     "end": "2026-09-13"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-12",
+     "end": "2026-09-18"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-19",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26154",
+   "category": "Feature",
+   "submitted": "2026-09-11",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-11",
+     "end": "2026-09-12"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-12",
+     "end": "2026-09-13"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-12",
+     "end": "2026-09-15"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-12",
+     "end": "2026-09-20"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-12",
+     "end": "2026-09-15"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-21",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26111",
+   "category": "Feature",
+   "submitted": "2026-09-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-12",
+     "end": "2026-09-13"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-13",
+     "end": "2026-09-16"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-13",
+     "end": "2026-09-16"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-13",
+     "end": "2026-09-16"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26194",
+   "category": "Other",
+   "submitted": "2026-09-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-12",
+     "end": "2026-09-14"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-14",
+     "end": "2026-09-18"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-14",
+     "end": "2026-09-18"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-14",
+     "end": "2026-09-16"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-14",
+     "end": "2026-09-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-14",
+     "end": "2026-09-16"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26159",
+   "category": "Other",
+   "submitted": "2026-09-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-13",
+     "end": "2026-09-14"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-14",
+     "end": "2026-10-02"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-14",
+     "end": "2026-09-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-14",
+     "end": "2026-09-19"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-02",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26116",
+   "category": "Commercial",
+   "submitted": "2026-09-14",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-14",
+     "end": "2026-09-15"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-15",
+     "end": "2026-09-17"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-15",
+     "end": "2026-09-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-15",
+     "end": "2026-09-17"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26022",
+   "category": "Television",
+   "submitted": "2026-09-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-15",
+     "end": "2026-09-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-16",
+     "end": "2026-09-19"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-16",
+     "end": "2026-09-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-16",
+     "end": "2026-09-19"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-20",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26036",
+   "category": "Other",
+   "submitted": "2026-09-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-15",
+     "end": "2026-09-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-16",
+     "end": "2026-09-17"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-16",
+     "end": "2026-09-19"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-16",
+     "end": "2026-09-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-16",
+     "end": "2026-09-19"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26158",
+   "category": "Other",
+   "submitted": "2026-09-16",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-16",
+     "end": "2026-09-17"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-17",
+     "end": "2026-09-20"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-17",
+     "end": "2026-09-19"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-17",
+     "end": "2026-09-21"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-21",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26042",
+   "category": "Still Photo",
+   "submitted": "2026-09-17",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-17",
+     "end": "2026-09-18"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-18",
+     "end": "2026-09-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-18",
+     "end": "2026-09-22"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26122",
+   "category": "Commercial",
+   "submitted": "2026-09-17",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-17",
+     "end": "2026-09-18"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-18",
+     "end": "2026-09-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-18",
+     "end": "2026-09-21"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-25",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26127",
+   "category": "Still Photo",
+   "submitted": "2026-09-17",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-17",
+     "end": "2026-09-18"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-18",
+     "end": "2026-09-27"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-18",
+     "end": "2026-09-19"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-18",
+     "end": "2026-09-21"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-18",
+     "end": "2026-09-23"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-18",
+     "end": "2026-09-23"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-28",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26101",
+   "category": "Feature",
+   "submitted": "2026-09-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-18",
+     "end": "2026-09-19"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-19",
+     "end": "2026-09-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-19",
+     "end": "2026-09-21"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26019",
+   "category": "Television",
+   "submitted": "2026-09-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-19",
+     "end": "2026-09-20"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-20",
+     "end": "2026-09-24"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-25",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26020",
+   "category": "Still Photo",
+   "submitted": "2026-09-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-20",
+     "end": "2026-09-21"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-21",
+     "end": "2026-09-22"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-21",
+     "end": "2026-09-23"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-21",
+     "end": "2026-09-24"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26212",
+   "category": "Commercial",
+   "submitted": "2026-09-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-20",
+     "end": "2026-09-22"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-22",
+     "end": "2026-10-02"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-22",
+     "end": "2026-09-29"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-03",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26067",
+   "category": "Television",
+   "submitted": "2026-09-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-21",
+     "end": "2026-09-22"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-22",
+     "end": "2026-09-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-22",
+     "end": "2026-09-24"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-09-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26156",
+   "category": "Feature",
+   "submitted": "2026-09-22",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-22",
+     "end": "2026-09-23"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-23",
+     "end": "2026-09-26"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-23",
+     "end": "2026-09-27"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-23",
+     "end": "2026-10-02"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-02",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26129",
+   "category": "Commercial",
+   "submitted": "2026-09-23",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-23",
+     "end": "2026-09-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-24",
+     "end": "2026-09-26"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-24",
+     "end": "2026-10-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-24",
+     "end": "2026-09-28"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-03",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26199",
+   "category": "Commercial",
+   "submitted": "2026-09-23",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-23",
+     "end": "2026-09-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-24",
+     "end": "2026-09-28"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-24",
+     "end": "2026-09-28"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-24",
+     "end": "2026-09-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-24",
+     "end": "2026-09-28"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-09-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26187",
+   "category": "Still Photo",
+   "submitted": "2026-09-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-25",
+     "end": "2026-09-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-26",
+     "end": "2026-09-28"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-26",
+     "end": "2026-09-29"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-26",
+     "end": "2026-10-04"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-26",
+     "end": "2026-09-29"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-05",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26197",
+   "category": "Other",
+   "submitted": "2026-09-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-25",
+     "end": "2026-09-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-26",
+     "end": "2026-10-02"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-26",
+     "end": "2026-10-01"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-26",
+     "end": "2026-09-30"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-02",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26208",
+   "category": "Still Photo",
+   "submitted": "2026-09-26",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-26",
+     "end": "2026-09-28"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-09-28",
+     "end": "2026-10-06"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-28",
+     "end": "2026-10-01"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-07",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26048",
+   "category": "Television",
+   "submitted": "2026-09-27",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-27",
+     "end": "2026-09-28"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-28",
+     "end": "2026-09-30"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-28",
+     "end": "2026-10-01"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-28",
+     "end": "2026-10-04"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26039",
+   "category": "Other",
+   "submitted": "2026-09-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-29",
+     "end": "2026-09-30"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-09-30",
+     "end": "2026-10-02"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-09-30",
+     "end": "2026-10-04"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-30",
+     "end": "2026-10-03"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26218",
+   "category": "Still Photo",
+   "submitted": "2026-09-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-09-29",
+     "end": "2026-09-30"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-09-30",
+     "end": "2026-10-02"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-09-30",
+     "end": "2026-10-02"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-03",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26088",
+   "category": "Feature",
+   "submitted": "2026-10-02",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-02",
+     "end": "2026-10-03"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-03",
+     "end": "2026-10-04"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-03",
+     "end": "2026-10-06"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-03",
+     "end": "2026-10-05"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-06",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26152",
+   "category": "Television",
+   "submitted": "2026-10-02",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-02",
+     "end": "2026-10-03"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-03",
+     "end": "2026-10-05"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-03",
+     "end": "2026-10-05"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-03",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-03",
+     "end": "2026-10-08"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-09",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26168",
+   "category": "Television",
+   "submitted": "2026-10-03",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-03",
+     "end": "2026-10-04"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-04",
+     "end": "2026-10-06"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-04",
+     "end": "2026-10-06"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-06",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26016",
+   "category": "Other",
+   "submitted": "2026-10-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-04",
+     "end": "2026-10-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-06",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-06",
+     "end": "2026-10-10"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-10",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26009",
+   "category": "Other",
+   "submitted": "2026-10-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-05",
+     "end": "2026-10-06"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-06",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-06",
+     "end": "2026-10-09"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-09",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26099",
+   "category": "Commercial",
+   "submitted": "2026-10-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-06",
+     "end": "2026-10-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-07",
+     "end": "2026-10-10"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-07",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-07",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-07",
+     "end": "2026-10-10"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26164",
+   "category": "Still Photo",
+   "submitted": "2026-10-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-06",
+     "end": "2026-10-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-08",
+     "end": "2026-10-12"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-08",
+     "end": "2026-10-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-08",
+     "end": "2026-10-10"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-12",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26206",
+   "category": "Other",
+   "submitted": "2026-10-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-06",
+     "end": "2026-10-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-07",
+     "end": "2026-10-11"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-07",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-07",
+     "end": "2026-10-10"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26018",
+   "category": "Commercial",
+   "submitted": "2026-10-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-07",
+     "end": "2026-10-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-08",
+     "end": "2026-10-12"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-08",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-08",
+     "end": "2026-11-04"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26102",
+   "category": "Commercial",
+   "submitted": "2026-10-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-07",
+     "end": "2026-10-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-08",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-08",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-08",
+     "end": "2026-10-11"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26113",
+   "category": "Commercial",
+   "submitted": "2026-10-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-07",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-09",
+     "end": "2026-10-10"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-09",
+     "end": "2026-10-13"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-09",
+     "end": "2026-10-12"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26069",
+   "category": "Still Photo",
+   "submitted": "2026-10-08",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-08",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-09",
+     "end": "2026-10-13"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-09",
+     "end": "2026-10-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-09",
+     "end": "2026-10-19"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-19",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26211",
+   "category": "Television",
+   "submitted": "2026-10-08",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-08",
+     "end": "2026-10-09"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-09",
+     "end": "2026-10-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-09",
+     "end": "2026-10-12"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-12",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26047",
+   "category": "Television",
+   "submitted": "2026-10-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-09",
+     "end": "2026-10-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-10",
+     "end": "2026-10-16"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-10",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-10",
+     "end": "2026-10-13"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26103",
+   "category": "Other",
+   "submitted": "2026-10-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-09",
+     "end": "2026-10-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-10",
+     "end": "2026-10-13"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-10",
+     "end": "2026-10-12"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26126",
+   "category": "Commercial",
+   "submitted": "2026-10-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-09",
+     "end": "2026-10-11"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-11",
+     "end": "2026-10-13"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-11",
+     "end": "2026-10-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-11",
+     "end": "2026-10-13"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26095",
+   "category": "Commercial",
+   "submitted": "2026-10-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-10",
+     "end": "2026-10-11"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-11",
+     "end": "2026-10-12"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-11",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-11",
+     "end": "2026-10-14"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-16",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26155",
+   "category": "Feature",
+   "submitted": "2026-10-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-10",
+     "end": "2026-10-11"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-11",
+     "end": "2026-10-13"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-11",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-11",
+     "end": "2026-10-13"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-15",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26133",
+   "category": "Commercial",
+   "submitted": "2026-10-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-12",
+     "end": "2026-10-13"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-13",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-13",
+     "end": "2026-10-16"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-13",
+     "end": "2026-10-17"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-17",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26207",
+   "category": "Feature",
+   "submitted": "2026-10-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-12",
+     "end": "2026-10-13"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-13",
+     "end": null
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-13",
+     "end": "2026-10-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-13",
+     "end": "2026-10-15"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26216",
+   "category": "Television",
+   "submitted": "2026-10-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-13",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-15",
+     "end": null
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-15",
+     "end": "2026-10-25"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-15",
+     "end": "2026-10-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-15",
+     "end": "2026-10-18"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26015",
+   "category": "Television",
+   "submitted": "2026-10-14",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-14",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-15",
+     "end": "2026-11-01"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-15",
+     "end": "2026-10-18"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-15",
+     "end": "2026-10-18"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-02",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26174",
+   "category": "Television",
+   "submitted": "2026-10-14",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-14",
+     "end": "2026-10-15"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-15",
+     "end": "2026-10-18"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-15",
+     "end": "2026-10-17"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-15",
+     "end": "2026-10-19"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-19",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26017",
+   "category": "Television",
+   "submitted": "2026-10-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-15",
+     "end": "2026-10-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-16",
+     "end": "2026-10-17"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-16",
+     "end": "2026-10-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-16",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26115",
+   "category": "Feature",
+   "submitted": "2026-10-17",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-17",
+     "end": "2026-10-18"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-18",
+     "end": "2026-10-21"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-18",
+     "end": "2026-10-21"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-18",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-18",
+     "end": "2026-10-21"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26061",
+   "category": "Television",
+   "submitted": "2026-10-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-18",
+     "end": "2026-10-20"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-20",
+     "end": "2026-10-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-20",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26151",
+   "category": "Commercial",
+   "submitted": "2026-10-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-18",
+     "end": "2026-10-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-19",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-19",
+     "end": "2026-10-23"
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26191",
+   "category": "Still Photo",
+   "submitted": "2026-10-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-18",
+     "end": "2026-10-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-19",
+     "end": "2026-10-20"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-19",
+     "end": "2026-10-21"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-19",
+     "end": "2026-10-23"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-23",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26064",
+   "category": "Still Photo",
+   "submitted": "2026-10-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-19",
+     "end": "2026-10-20"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-20",
+     "end": null
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-20",
+     "end": "2026-10-21"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-20",
+     "end": "2026-10-24"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26214",
+   "category": "Feature",
+   "submitted": "2026-10-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-19",
+     "end": "2026-10-20"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-20",
+     "end": "2026-10-21"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-20",
+     "end": "2026-10-24"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-20",
+     "end": "2026-10-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-20",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26198",
+   "category": "Feature",
+   "submitted": "2026-10-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-20",
+     "end": "2026-10-21"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-21",
+     "end": "2026-10-23"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-21",
+     "end": "2026-10-25"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-25",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26140",
+   "category": "Commercial",
+   "submitted": "2026-10-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-21",
+     "end": "2026-10-22"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-22",
+     "end": "2026-10-26"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-22",
+     "end": "2026-10-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-22",
+     "end": "2026-10-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-26",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26117",
+   "category": "Still Photo",
+   "submitted": "2026-10-22",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-22",
+     "end": "2026-10-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-24",
+     "end": "2026-10-28"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-24",
+     "end": "2026-10-28"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-29",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26166",
+   "category": "Other",
+   "submitted": "2026-10-23",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-23",
+     "end": "2026-10-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-24",
+     "end": "2026-10-28"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-24",
+     "end": "2026-10-25"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-24",
+     "end": "2026-10-26"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-24",
+     "end": "2026-10-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-28",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26063",
+   "category": "Still Photo",
+   "submitted": "2026-10-24",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-24",
+     "end": "2026-10-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-26",
+     "end": "2026-10-30"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-26",
+     "end": "2026-11-21"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-26",
+     "end": "2026-10-30"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-21",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26162",
+   "category": "Television",
+   "submitted": "2026-10-24",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-24",
+     "end": "2026-10-25"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-25",
+     "end": "2026-10-29"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-25",
+     "end": "2026-10-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-25",
+     "end": "2026-10-28"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-10-29",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26090",
+   "category": "Commercial",
+   "submitted": "2026-10-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-25",
+     "end": "2026-10-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-26",
+     "end": "2026-10-28"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-26",
+     "end": "2026-10-29"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-10-29",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26136",
+   "category": "Commercial",
+   "submitted": "2026-10-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-25",
+     "end": "2026-10-27"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-27",
+     "end": "2026-10-28"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-27",
+     "end": "2026-10-31"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-27",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-27",
+     "end": "2026-10-30"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26120",
+   "category": "Other",
+   "submitted": "2026-10-28",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-28",
+     "end": "2026-10-30"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-30",
+     "end": "2026-11-06"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-07",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26074",
+   "category": "Feature",
+   "submitted": "2026-10-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-29",
+     "end": "2026-10-30"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-30",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-30",
+     "end": "2026-11-01"
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26070",
+   "category": "Still Photo",
+   "submitted": "2026-10-30",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-30",
+     "end": "2026-11-01"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-01",
+     "end": "2026-11-04"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-01",
+     "end": "2026-11-04"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26131",
+   "category": "Other",
+   "submitted": "2026-10-30",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-30",
+     "end": "2026-10-31"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-31",
+     "end": "2026-11-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-31",
+     "end": "2026-11-04"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26182",
+   "category": "Other",
+   "submitted": "2026-10-30",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-30",
+     "end": "2026-10-31"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-31",
+     "end": "2026-11-04"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-31",
+     "end": "2026-11-04"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-10-31",
+     "end": "2026-11-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-31",
+     "end": "2026-11-03"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-05",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26210",
+   "category": "Still Photo",
+   "submitted": "2026-10-30",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-30",
+     "end": "2026-10-31"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-31",
+     "end": "2026-11-03"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-10-31",
+     "end": "2026-11-01"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-10-31",
+     "end": "2026-11-07"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-31",
+     "end": "2026-11-05"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-07",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26215",
+   "category": "Commercial",
+   "submitted": "2026-10-30",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-10-30",
+     "end": "2026-10-31"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-10-31",
+     "end": "2026-11-02"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-10-31",
+     "end": "2026-11-02"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-03",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26001",
+   "category": "Television",
+   "submitted": "2026-11-03",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-03",
+     "end": "2026-11-05"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-05",
+     "end": "2026-11-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-05",
+     "end": "2026-11-07"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-09",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26032",
+   "category": "Television",
+   "submitted": "2026-11-03",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-03",
+     "end": "2026-11-04"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-04",
+     "end": "2026-11-07"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-04",
+     "end": "2026-11-07"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-04",
+     "end": "2026-11-13"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-04",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26118",
+   "category": "Commercial",
+   "submitted": "2026-11-03",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-03",
+     "end": "2026-11-04"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-04",
+     "end": "2026-11-05"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-04",
+     "end": "2026-11-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-04",
+     "end": "2026-11-08"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26028",
+   "category": "Television",
+   "submitted": "2026-11-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-04",
+     "end": "2026-11-06"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-06",
+     "end": "2026-11-09"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-09",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26205",
+   "category": "Other",
+   "submitted": "2026-11-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-04",
+     "end": "2026-11-05"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-05",
+     "end": "2026-12-04"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-05",
+     "end": "2026-11-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-05",
+     "end": "2026-11-07"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-12-05",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26006",
+   "category": "Still Photo",
+   "submitted": "2026-11-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-05",
+     "end": "2026-11-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-06",
+     "end": "2026-11-07"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-06",
+     "end": "2026-11-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-06",
+     "end": "2026-11-08"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-10",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26007",
+   "category": "Feature",
+   "submitted": "2026-11-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-05",
+     "end": "2026-11-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-06",
+     "end": "2026-11-10"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-06",
+     "end": "2026-11-10"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-06",
+     "end": "2026-11-08"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-06",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26010",
+   "category": "Other",
+   "submitted": "2026-11-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-05",
+     "end": "2026-11-06"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-06",
+     "end": "2026-11-08"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-06",
+     "end": "2026-11-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-06",
+     "end": "2026-11-10"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-10",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26049",
+   "category": "Other",
+   "submitted": "2026-11-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-05",
+     "end": "2026-11-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-07",
+     "end": "2026-11-10"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-07",
+     "end": "2026-11-10"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-11",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26000",
+   "category": "Television",
+   "submitted": "2026-11-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-06",
+     "end": "2026-11-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-08",
+     "end": null
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-08",
+     "end": "2026-11-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-08",
+     "end": "2026-11-24"
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26005",
+   "category": "Feature",
+   "submitted": "2026-11-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-06",
+     "end": "2026-11-08"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-08",
+     "end": "2026-11-12"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-08",
+     "end": "2026-11-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-08",
+     "end": "2026-11-11"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-13",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26081",
+   "category": "Commercial",
+   "submitted": "2026-11-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-06",
+     "end": "2026-11-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-07",
+     "end": null
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-07",
+     "end": "2026-11-09"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-07",
+     "end": "2026-11-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-07",
+     "end": "2026-11-29"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26217",
+   "category": "Commercial",
+   "submitted": "2026-11-06",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-06",
+     "end": "2026-11-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-07",
+     "end": "2026-11-08"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-07",
+     "end": "2026-11-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-07",
+     "end": "2026-11-22"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-23",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26153",
+   "category": "Still Photo",
+   "submitted": "2026-11-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-07",
+     "end": "2026-11-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-09",
+     "end": "2026-11-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-09",
+     "end": null
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26033",
+   "category": "Television",
+   "submitted": "2026-11-08",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-08",
+     "end": "2026-11-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-10",
+     "end": null
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-10",
+     "end": "2026-11-12"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-10",
+     "end": "2026-11-20"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26213",
+   "category": "Feature",
+   "submitted": "2026-11-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-09",
+     "end": "2026-11-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-10",
+     "end": "2026-11-14"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-10",
+     "end": "2026-11-14"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-14",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26062",
+   "category": "Commercial",
+   "submitted": "2026-11-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-10",
+     "end": "2026-11-11"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-11",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-11",
+     "end": "2026-11-14"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-11",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-11",
+     "end": "2026-11-14"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-17",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26119",
+   "category": "Still Photo",
+   "submitted": "2026-11-10",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-10",
+     "end": "2026-11-11"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-11",
+     "end": "2026-11-15"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-11",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-11",
+     "end": "2026-11-13"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-11",
+     "end": "2026-11-14"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-17",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26034",
+   "category": "Commercial",
+   "submitted": "2026-11-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-12",
+     "end": "2026-11-13"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-13",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-13",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-13",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-13",
+     "end": "2026-11-17"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26040",
+   "category": "Commercial",
+   "submitted": "2026-11-12",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-12",
+     "end": "2026-11-14"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-14",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-14",
+     "end": "2026-11-17"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-18",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26075",
+   "category": "Television",
+   "submitted": "2026-11-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-13",
+     "end": "2026-11-14"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-14",
+     "end": "2026-11-18"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-14",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-14",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-14",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26121",
+   "category": "Television",
+   "submitted": "2026-11-13",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-13",
+     "end": "2026-11-14"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-14",
+     "end": "2026-11-15"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-14",
+     "end": "2026-11-15"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-14",
+     "end": "2026-11-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-14",
+     "end": "2026-11-17"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-22",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26150",
+   "category": "Television",
+   "submitted": "2026-11-14",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-14",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-16",
+     "end": null
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-16",
+     "end": "2026-11-18"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-16",
+     "end": "2026-11-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-16",
+     "end": "2026-11-20"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26024",
+   "category": "Other",
+   "submitted": "2026-11-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-15",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-16",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-16",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-16",
+     "end": "2026-11-26"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-16",
+     "end": "2026-11-20"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-26",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26066",
+   "category": "Television",
+   "submitted": "2026-11-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-15",
+     "end": "2026-11-16"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-16",
+     "end": "2026-11-23"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-16",
+     "end": "2026-11-20"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-16",
+     "end": "2026-11-19"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26195",
+   "category": "Television",
+   "submitted": "2026-11-15",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-15",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-17",
+     "end": "2026-11-18"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-17",
+     "end": "2026-11-23"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-17",
+     "end": "2026-11-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-17",
+     "end": "2026-11-19"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26130",
+   "category": "Feature",
+   "submitted": "2026-11-16",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-16",
+     "end": "2026-11-17"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-17",
+     "end": "2026-11-19"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-17",
+     "end": "2026-11-21"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-17",
+     "end": "2026-11-19"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-17",
+     "end": "2026-11-24"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-17",
+     "end": "2026-11-19"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-25",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26013",
+   "category": "Commercial",
+   "submitted": "2026-11-17",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-17",
+     "end": "2026-11-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-19",
+     "end": "2026-11-20"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-19",
+     "end": "2026-11-23"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-24",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26053",
+   "category": "Television",
+   "submitted": "2026-11-18",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-18",
+     "end": "2026-11-19"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-19",
+     "end": "2026-11-22"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-19",
+     "end": "2026-11-21"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-23",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26157",
+   "category": "Commercial",
+   "submitted": "2026-11-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-19",
+     "end": "2026-11-21"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-21",
+     "end": null
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26196",
+   "category": "Commercial",
+   "submitted": "2026-11-19",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-19",
+     "end": "2026-11-20"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-20",
+     "end": "2026-11-23"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-20",
+     "end": "2026-11-21"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-20",
+     "end": "2026-11-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-20",
+     "end": "2026-11-22"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-29",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26114",
+   "category": "Still Photo",
+   "submitted": "2026-11-20",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-20",
+     "end": "2026-11-22"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-22",
+     "end": "2026-11-23"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-22",
+     "end": "2026-11-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-22",
+     "end": "2026-11-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26029",
+   "category": "Television",
+   "submitted": "2026-11-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-21",
+     "end": "2026-11-23"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-23",
+     "end": "2026-11-26"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-23",
+     "end": "2026-11-28"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-28",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26038",
+   "category": "Still Photo",
+   "submitted": "2026-11-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-21",
+     "end": "2026-11-23"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-23",
+     "end": "2026-11-25"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-23",
+     "end": "2026-11-28"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-23",
+     "end": "2026-11-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-23",
+     "end": "2026-11-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-29",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26134",
+   "category": "Television",
+   "submitted": "2026-11-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-21",
+     "end": "2026-11-23"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-23",
+     "end": null
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-23",
+     "end": "2026-11-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-23",
+     "end": "2026-11-26"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26179",
+   "category": "Television",
+   "submitted": "2026-11-21",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-21",
+     "end": "2026-11-22"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-22",
+     "end": "2026-11-25"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-22",
+     "end": "2026-11-28"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-22",
+     "end": "2026-11-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-22",
+     "end": "2026-11-25"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-11-28",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26050",
+   "category": "Still Photo",
+   "submitted": "2026-11-23",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-23",
+     "end": "2026-11-24"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-24",
+     "end": "2026-11-25"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-24",
+     "end": "2026-11-27"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-28",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26002",
+   "category": "Commercial",
+   "submitted": "2026-11-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-25",
+     "end": "2026-11-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-26",
+     "end": "2026-11-29"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-26",
+     "end": "2026-11-30"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26097",
+   "category": "Television",
+   "submitted": "2026-11-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-25",
+     "end": "2026-11-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-26",
+     "end": "2026-12-05"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-26",
+     "end": "2026-11-30"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-12-05",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26163",
+   "category": "Television",
+   "submitted": "2026-11-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-25",
+     "end": "2026-11-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-26",
+     "end": "2026-11-28"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-26",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-26",
+     "end": "2026-11-29"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26202",
+   "category": "Other",
+   "submitted": "2026-11-25",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-25",
+     "end": "2026-11-26"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-26",
+     "end": "2026-11-30"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-26",
+     "end": "2026-11-29"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-11-30",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26173",
+   "category": "Feature",
+   "submitted": "2026-11-27",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-27",
+     "end": "2026-11-29"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-29",
+     "end": "2026-12-01"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-29",
+     "end": "2026-12-07"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-29",
+     "end": "2026-12-01"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-12-07",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26186",
+   "category": "Other",
+   "submitted": "2026-11-27",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-27",
+     "end": "2026-11-28"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-28",
+     "end": null
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-28",
+     "end": "2026-12-02"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-28",
+     "end": "2026-12-06"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-28",
+     "end": "2026-12-01"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26031",
+   "category": "Feature",
+   "submitted": "2026-11-28",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-28",
+     "end": "2026-11-30"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-30",
+     "end": "2026-12-01"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-30",
+     "end": "2026-12-02"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-30",
+     "end": "2026-12-04"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-12-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26043",
+   "category": "Feature",
+   "submitted": "2026-11-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-29",
+     "end": "2026-11-30"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-11-30",
+     "end": "2026-12-01"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-11-30",
+     "end": "2026-12-02"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-30",
+     "end": "2026-12-04"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-12-04",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26104",
+   "category": "Commercial",
+   "submitted": "2026-11-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-29",
+     "end": "2026-11-30"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-11-30",
+     "end": "2026-12-01"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-11-30",
+     "end": "2026-12-08"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-11-30",
+     "end": "2026-12-07"
+    }
+   ],
+   "target_days": 8,
+   "issued": "2026-12-08",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26176",
+   "category": "Other",
+   "submitted": "2026-11-29",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-29",
+     "end": "2026-12-01"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-01",
+     "end": "2026-12-02"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-12-01",
+     "end": "2026-12-03"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-01",
+     "end": "2026-12-05"
+    }
+   ],
+   "target_days": 6,
+   "issued": "2026-12-06",
+   "status": "issued"
+  },
+  {
+   "permit_id": "SYN-26143",
+   "category": "Commercial",
+   "submitted": "2026-11-30",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-11-30",
+     "end": "2026-12-01"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-12-01",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-01",
+     "end": "2026-12-03"
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "overdue"
+  },
+  {
+   "permit_id": "SYN-26128",
+   "category": "Commercial",
+   "submitted": "2026-12-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-04",
+     "end": "2026-12-05"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-05",
+     "end": "2026-12-07"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-12-05",
+     "end": "2026-12-06"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-05",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "in_review"
+  },
+  {
+   "permit_id": "SYN-26141",
+   "category": "Other",
+   "submitted": "2026-12-04",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-04",
+     "end": "2026-12-05"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-05",
+     "end": "2026-12-09"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-12-05",
+     "end": "2026-12-09"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-12-05",
+     "end": "2026-12-09"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-12-05",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-05",
+     "end": "2026-12-09"
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "in_review"
+  },
+  {
+   "permit_id": "SYN-26054",
+   "category": "Commercial",
+   "submitted": "2026-12-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-05",
+     "end": "2026-12-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-07",
+     "end": "2026-12-11"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-12-07",
+     "end": "2026-12-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-07",
+     "end": "2026-12-10"
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "in_review"
+  },
+  {
+   "permit_id": "SYN-26056",
+   "category": "Television",
+   "submitted": "2026-12-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-05",
+     "end": "2026-12-07"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-07",
+     "end": "2026-12-10"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-12-07",
+     "end": "2026-12-11"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-12-07",
+     "end": "2026-12-09"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-07",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "in_review"
+  },
+  {
+   "permit_id": "SYN-26096",
+   "category": "Still Photo",
+   "submitted": "2026-12-05",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-05",
+     "end": "2026-12-07"
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-12-07",
+     "end": "2026-12-11"
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-07",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "in_review"
+  },
+  {
+   "permit_id": "SYN-26098",
+   "category": "Television",
+   "submitted": "2026-12-07",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-07",
+     "end": "2026-12-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-09",
+     "end": null
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-12-09",
+     "end": "2026-12-10"
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-12-09",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-09",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "in_review"
+  },
+  {
+   "permit_id": "SYN-26093",
+   "category": "Television",
+   "submitted": "2026-12-08",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-08",
+     "end": "2026-12-09"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-09",
+     "end": null
+    },
+    {
+     "dept": "LAPD",
+     "start": "2026-12-09",
+     "end": null
+    },
+    {
+     "dept": "LADOT posting",
+     "start": "2026-12-09",
+     "end": "2026-12-11"
+    },
+    {
+     "dept": "Rec & Parks",
+     "start": "2026-12-09",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-09",
+     "end": null
+    }
+   ],
+   "target_days": 8,
+   "issued": null,
+   "status": "in_review"
+  },
+  {
+   "permit_id": "SYN-26092",
+   "category": "Television",
+   "submitted": "2026-12-09",
+   "departments": [
+    {
+     "dept": "FilmLA intake",
+     "start": "2026-12-09",
+     "end": "2026-12-10"
+    },
+    {
+     "dept": "LAFD",
+     "start": "2026-12-10",
+     "end": null
+    },
+    {
+     "dept": "Neighborhood notification",
+     "start": "2026-12-10",
+     "end": null
+    }
+   ],
+   "target_days": 6,
+   "issued": null,
+   "status": "in_review"
+  }
+ ]
+}
