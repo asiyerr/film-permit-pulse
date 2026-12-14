@@ -19,6 +19,10 @@
     {"quarter": "2026-Q2", "shoot_days": 4711, "source_title": "FilmLA news release, Q2 2026 (Jul 23, 2026)", "source_url": "https://filmla.com/wp-content/uploads/FilmLA-News-Release-Q2-2026-LA-Production-Report.pdf"},
     {"quarter": "2026-Q3", "shoot_days": 4171, "source_title": "FilmLA Q3 report (Oct 21, 2026)", "source_url": "https://filmla.com/filmla-q3-report-tax-credit-projects-now-make-up-40-percent-of-scripted-on-location-filming-in-los-angeles-nearly-double-last-years-share/"}
   ],
+  "events": [
+    {"quarter": "2023-Q3", "label": "WGA and SAG-AFTRA strikes", "source_title": "FilmLA news release, Q3 2023: \"No Surprise: Summer of Strikes Sends LA Shoot Days Lower\"", "source_url": "https://filmla.com/wp-content/uploads/2023-Q3-FilmLA-News-Release-10-16-23_v4.pdf"},
+    {"quarter": "2025-Q3", "label": "State tax credit expanded", "source_title": "FilmLA Q3 2026 report: 214 projects awarded through the expanded program since July 2025", "source_url": "https://filmla.com/filmla-q3-report-tax-credit-projects-now-make-up-40-percent-of-scripted-on-location-filming-in-los-angeles-nearly-double-last-years-share/"}
+  ],
   "latest_breakdown": {
     "quarter": "2026-Q3",
     "compare_quarter": "2025-Q3",

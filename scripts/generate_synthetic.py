@@ -19,14 +19,17 @@ OUT = Path(__file__).resolve().parent.parent / "data" / "synthetic_permits.json"
 
 CATEGORIES = [("Television", 30), ("Commercial", 22), ("Feature", 14), ("Still Photo", 14), ("Other", 20)]
 
-# dept -> (probability involved, typical days, spread in days)
+# dept -> (probability involved, typical days, extra spread, chance of a long review, long-review extra days)
+# Medians stay close; the long tail is what separates departments.
 DEPARTMENTS = {
-    "LAFD": (0.75, 2, 2),
-    "LAPD": (0.35, 2, 2),
-    "LADOT posting": (0.55, 3, 1),
-    "Rec & Parks": (0.20, 5, 3),
-    "Neighborhood notification": (1.00, 3, 1),
+    "LAFD": (0.75, 2, 1, 0.15, (3, 7)),
+    "LAPD": (0.35, 2, 2, 0.08, (2, 5)),
+    "LADOT posting": (0.55, 3, 0, 0.03, (1, 2)),
+    "Rec & Parks": (0.20, 4, 3, 0.20, (3, 8)),
+    "Neighborhood notification": (1.00, 3, 0, 0.05, (1, 3)),
 }
+UNRESOLVED_WINDOW = 24  # days before AS_OF in which a review may still be open
+UNRESOLVED_CHANCE = 0.4
 
 
 def iso(d):
@@ -42,17 +45,15 @@ def main():
         submitted = FIRST_SUBMIT + dt.timedelta(days=rng.randrange(span))
         intake_end = submitted + dt.timedelta(days=rng.choice([1, 1, 2]))
         reviews = [("FilmLA intake", submitted, intake_end)]
-        for dept, (p, typical, spread) in DEPARTMENTS.items():
+        for dept, (p, typical, spread, tail_p, tail) in DEPARTMENTS.items():
             if rng.random() > p:
                 continue
             days = max(1, typical + rng.randint(-1, spread))
-            if rng.random() < 0.12:  # short-notice change or missing document
-                days += rng.randint(2, 6)
-            if rng.random() < 0.03:  # stalled review
-                days += rng.randint(10, 25)
+            if rng.random() < tail_p:  # short-notice change, missing document or scheduling conflict
+                days += rng.randint(*tail)
             reviews.append((dept, intake_end, intake_end + dt.timedelta(days=days)))
         # Recent applications sometimes have one review still unresolved as of AS_OF.
-        if (AS_OF - submitted).days <= 60 and len(reviews) > 1 and rng.random() < 0.3:
+        if (AS_OF - submitted).days <= UNRESOLVED_WINDOW and len(reviews) > 1 and rng.random() < UNRESOLVED_CHANCE:
             dept, start, _ = rng.choice(reviews[1:])
             reviews = [(d, s, AS_OF + dt.timedelta(days=1)) if d == dept else (d, s, e) for d, s, e in reviews]
         involved = {r[0] for r in reviews}
