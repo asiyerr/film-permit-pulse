@@ -293,13 +293,14 @@
     );
 
     const takeaways = [
+      ["LA County's film and TV industry averaged 92,454 payroll jobs in 2025, down 36.3% from its 2022 peak (", link("https://lacounty.gov/2026/11/16/la-county-releases-new-report-highlighting-production-and-job-losses-in-screen-industries-and-recommendations-for-county-action/", "LA County, Nov 2026"), ")."],
       "The decline continued after the 2023 strikes and the 2025 tax-credit expansion; commercials, which don't qualify for the credit, fell most.",
       `Small "Other" shoots (stills, student films, documentaries, online content) are the largest category, so a low-impact permit path would reach the most shoots.`,
     ];
     const ul = el("takeaways");
     takeaways.forEach((text) => {
       const li = document.createElement("li");
-      li.textContent = text;
+      li.append(...[text].flat());
       ul.append(li);
     });
 
