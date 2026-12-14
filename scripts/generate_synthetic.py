@@ -88,6 +88,9 @@ def main():
         "seed": SEED,
         "as_of": AS_OF.isoformat(),
         "units": "calendar days",
+        "target_rule": "6 calendar days, or 8 when Rec & Parks or LAPD review the permit",
+        # Illustrative goals a Film Office might set; not City policy.
+        "goals": {"median_days": 6, "within_target_pct": 90},
         "permits": permits,
     }
     OUT.write_text(json.dumps(out, indent=1) + "\n")

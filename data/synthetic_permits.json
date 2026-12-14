@@ -4,6 +4,11 @@
  "seed": 2026,
  "as_of": "2026-12-11",
  "units": "calendar days",
+ "target_rule": "6 calendar days, or 8 when Rec & Parks or LAPD review the permit",
+ "goals": {
+  "median_days": 6,
+  "within_target_pct": 90
+ },
  "permits": [
   {
    "permit_id": "SYN-26001",
