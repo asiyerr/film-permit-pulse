@@ -110,6 +110,7 @@ h4 { margin: 0 0 0.35rem; font-size: 1rem; }
 /* Section opener and closer */
 .verdict { font-family: var(--serif); font-size: 1.3rem; line-height: 1.35; color: var(--ink); max-width: 48ch; margin: 0.25rem 0 1rem; }
 .next-strip { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.6rem 1rem; margin: 1.5rem 0 0; padding: 0.8rem 1rem; border-left: 3px solid var(--accent); background: var(--bg-soft); border-radius: 0 6px 6px 0; }
+.cta-strip { display: block; }
 .next-btn { flex: none; font-size: 0.88rem; font-weight: 600; text-decoration: none; padding: 0.3rem 0.75rem; border: 1px solid var(--accent); border-radius: 6px; background: var(--bg); }
 
 /* Inline bar lists */
