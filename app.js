@@ -132,9 +132,9 @@
     lead.textContent = `Filming is ${Math.abs(fy.published.pct_vs_avg)}% below its five-year average.`;
     el("sum-production").append(
       lead,
-      ` FilmLA's ${qLabel(fy.published.quarter)} count of on-location shoot days, against the same quarter's average over the previous five years (`,
+      ` That is FilmLA's published comparison of ${qLabel(fy.published.quarter)} on-location shoot days with the average ${fy.published.quarter.slice(5)} of the previous five years (`,
       link(fy.published.source_url, "source"),
-      `). ${qLabel(latest.quarter)} logged ${fmt(latest.shoot_days)} shoot days, ${Math.abs(yoy).toFixed(1)}% ${yoy < 0 ? "below" : "above"} ${qLabel(prevYearQ)}.`
+      `). ${qLabel(latest.quarter)} had ${fmt(latest.shoot_days)} shoot days, ${Math.abs(yoy).toFixed(1)}% ${yoy < 0 ? "fewer" : "more"} than ${qLabel(prevYearQ)}.`
     );
 
     const quarterIndex = Object.fromEntries(qs.map((q, i) => [q.quarter, i]));
@@ -226,7 +226,7 @@
     const bigLabel = document.createElement("p");
     bigLabel.className = "big-label";
     bigLabel.append(
-      `${qLabel(fy.published.quarter)} shoot days against the average of the same quarter over the previous five years, as published by FilmLA (`,
+      "FilmLA's published figure (",
       link(fy.published.source_url, "source"),
       ")."
     );
@@ -245,19 +245,14 @@
     );
 
     const takeaways = [
-      ["Why permitting matters.", "Strikes, tax credits and studio budgets are outside the City's control. How fast and how costly a permit is are not."],
-      [null, `The decline continued after the 2023 strikes ended and after the state tax credit was expanded. Features were the only category to grow year over year in ${qLabel(bd.quarter)}, and commercials, which do not qualify for the credit, fell the most.`],
-      [null, `Small shoots in FilmLA's "Other" category (stills, student films, documentaries, online content) made up ${otherShare}% of shoot days. A faster, cheaper path for low-impact permits would reach a large share of permitted activity.`],
+      "Permit speed and cost are among the few causes of this decline that the City controls directly.",
+      `The decline continued after the 2023 strikes ended and after the state tax credit was expanded. Features were the only category to grow year over year in ${qLabel(bd.quarter)}, and commercials, which do not qualify for the credit, fell the most.`,
+      `FilmLA's "Other" category covers stills, student films, documentaries and online content. A faster, cheaper path for these low-impact permits would reach the largest category of shoot days.`,
     ];
     const ul = el("takeaways");
-    takeaways.forEach(([lead, text]) => {
+    takeaways.forEach((text) => {
       const li = document.createElement("li");
-      if (lead) {
-        const b = document.createElement("strong");
-        b.textContent = lead;
-        li.append(b, " ");
-      }
-      li.append(text);
+      li.textContent = text;
       ul.append(li);
     });
 
@@ -471,7 +466,7 @@
       l.textContent = k.label;
       const g = document.createElement("div");
       g.className = "goal" + (k.met ? "" : " bad");
-      g.textContent = `Goal: ${k.goal} · ${k.met ? "met" : "missed"}`;
+      g.textContent = `Goal: ${k.goal}, ${k.met ? "met" : "missed"}`;
       div.append(v, l, g);
       kBox.append(div);
     });
