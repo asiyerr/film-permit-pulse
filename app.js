@@ -122,17 +122,24 @@
     const qs = filmla.quarters;
     const first = qs[0];
     const latest = qs[qs.length - 1];
-    const dropFromFirst = Math.abs((latest.shoot_days / first.shoot_days - 1) * 100).toFixed(0);
+    const fy = filmla.five_year;
+    const byQ = Object.fromEntries(qs.map((q) => [q.quarter, q.shoot_days]));
+    const prevYearQ = latest.quarter.replace(/^\d{4}/, (y) => String(+y - 1));
+    const yoy = (latest.shoot_days / byQ[prevYearQ] - 1) * 100;
 
-    el("sum-drop").textContent = `${dropFromFirst}% since ${qLabel(first.quarter)}`;
-    el("sum-latest").textContent = fmt(latest.shoot_days);
-    el("sum-latest-q").textContent = qLabel(latest.quarter);
-    el("sum-first").textContent = fmt(first.shoot_days);
-    el("sum-first-q").textContent = qLabel(first.quarter);
+    // Lead with FilmLA's seasonally like-for-like comparison, not a Q1-to-Q3 drop.
+    const lead = document.createElement("strong");
+    lead.textContent = `Filming is ${Math.abs(fy.published.pct_vs_avg)}% below its five-year average.`;
+    el("sum-production").append(
+      lead,
+      ` FilmLA's ${qLabel(fy.published.quarter)} count of on-location shoot days, against the same quarter's average over the previous five years (`,
+      link(fy.published.source_url, "source"),
+      `). ${qLabel(latest.quarter)} logged ${fmt(latest.shoot_days)} shoot days, ${Math.abs(yoy).toFixed(1)}% ${yoy < 0 ? "below" : "above"} ${qLabel(prevYearQ)}.`
+    );
 
     const quarterIndex = Object.fromEntries(qs.map((q, i) => [q.quarter, i]));
     const events = (filmla.events || []).filter((e) => e.quarter in quarterIndex);
-    el("quarterly-title").textContent = `Shoot days down ${dropFromFirst}% since ${qLabel(first.quarter)}`;
+    el("quarterly-title").textContent = `Shoot days per quarter, ${qLabel(first.quarter)}–${qLabel(latest.quarter)}`;
     chart(
       "chart-quarterly",
       {
@@ -212,7 +219,6 @@
         bd.categories.map((c, i) => `${c.category} ${fmt(c.shoot_days)} vs ${fmt(c.prior_year)} (${pct(changes[i])})`).join("; ") + "."
     );
 
-    const fy = filmla.five_year;
     el("five-year-title").textContent = `${qLabel(fy.published.quarter)} vs its five-year average`;
     const big = document.createElement("div");
     big.className = "big";
@@ -434,7 +440,7 @@
     const asOf = syn.as_of;
     const asOfText = parseDate(asOf).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
     el("syn-meta").append(
-      `${syn.permits.length} made-up permits, as of ${asOfText}. Targets follow the lead times in `,
+      ` ${syn.permits.length} made-up permits, as of ${asOfText}. Targets follow the lead times in `,
       link("#journey", "Section 2"),
       `: ${syn.target_rule}.`
     );
@@ -478,7 +484,7 @@
       .map(([dept, xs]) => ({ dept, median: median(xs), p90: quantile(xs, 0.9), n: xs.length }))
       .sort((a, b) => b.p90 - a.p90 || b.median - a.median);
     const slowest = depts[0];
-    el("depts-title").textContent = `${slowest.dept} is the slowest sign-off: 1 in 10 reviews takes ${slowest.p90}+ days`;
+    el("depts-title").textContent = `In this synthetic sample, ${slowest.dept} has the longest slow-case reviews (${slowest.p90}+ days for 1 in 10)`;
     chart(
       "chart-depts",
       {
