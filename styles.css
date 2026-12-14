@@ -311,7 +311,18 @@ tr.overdue td:first-child { box-shadow: inset 3px 0 0 var(--bad); }
 .ask-table tbody th { font-weight: 700; color: var(--ink); width: 34%; }
 .ask-table td:last-child { color: var(--accent); font-weight: 600; }
 /* Phones: each field becomes a labeled block. */
+.narrow-only { display: none; }
+
 @media (max-width: 719px) {
+  .narrow-only { display: inline; }
+  .bar-label { display: none; }
+  .section-bar .wrap { gap: 0.4rem; padding-top: 0.45rem; padding-bottom: 0.45rem; padding-right: 2rem; -webkit-mask-image: linear-gradient(to right, #000 85%, transparent); mask-image: linear-gradient(to right, #000 85%, transparent); }
+  .section-bar .wrap.at-end { -webkit-mask-image: none; mask-image: none; }
+  .section-bar a { padding: 0.3rem 0.65rem; font-size: 0.82rem; }
+  .stat { padding: 0.8rem 0.85rem; }
+  .stat-value { font-size: 2rem; }
+  .stat-line { font-size: 0.8rem; }
+  .synthetic-zone { padding: 0.5rem; }
   /* Open-permits table keeps Permit, Days open and Waiting on. */
   .narrow-hide { display: none; }
   td.wrap-cell { min-width: 0; }

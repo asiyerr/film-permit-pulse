@@ -65,7 +65,9 @@
         ctx.fillStyle = INK;
         ctx.font = `600 12px ${FONT}`;
         ctx.textAlign = rightHalf ? "right" : "left";
-        ctx.fillText(m.label, x + (rightHalf ? -6 : 6), chartArea.top + 12 + row * 16);
+        // Phones get numbers; the note under the chart names each event.
+        const text = chart.width < 500 ? String(row + 1) : m.label;
+        ctx.fillText(text, x + (rightHalf ? -6 : 6), chartArea.top + 12 + row * 16);
         ctx.restore();
       });
     },
@@ -127,7 +129,17 @@
       p.append(...content);
       return p;
     };
-    box.append(make("stat-label", label), make("stat-value", value), ...lines.map((l) => (l instanceof Node ? l : make("stat-line", l))));
+    box.append(make("stat-label", ...[label].flat()), make("stat-value", value), ...lines.map((l) => (l instanceof Node ? l : make("stat-line", l))));
+  }
+
+  // Long label on wide screens, short label on phones (CSS toggles which shows).
+  function dual(wide, narrow) {
+    return [["narrow-hide", wide], ["narrow-only", narrow]].map(([cls, text]) => {
+      const span = document.createElement("span");
+      span.className = cls;
+      span.textContent = text;
+      return span;
+    });
   }
 
   // Lightweight horizontal bars as an HTML list: label, track and count.
@@ -170,13 +182,13 @@
     const fySrc = document.createElement("p");
     fySrc.className = "stat-line";
     fySrc.append(`FilmLA, ${qLabel(fy.published.quarter)} (`, link(fy.published.source_url, "source"), ")");
-    statTile("stat-five-year", "Filming vs five-year average", pct(fy.published.pct_vs_avg), fySrc);
+    statTile("stat-five-year", dual("Filming vs five-year average", "Vs five-year average"), pct(fy.published.pct_vs_avg), fySrc);
     const delta = document.createElement("p");
     delta.className = `stat-line delta ${yoy < 0 ? "down" : "up"}`;
     delta.textContent = `${yoy < 0 ? "Down" : "Up"} ${Math.abs(yoy).toFixed(1)}% vs ${qLabel(prevYearQ)}`;
     statTile(
       "stat-latest",
-      `On-location shoot days, ${qLabel(latest.quarter)}`,
+      dual(`On-location shoot days, ${qLabel(latest.quarter)}`, `Shoot days, ${qLabel(latest.quarter)}`),
       fmt(latest.shoot_days),
       delta,
       ...(isLowest ? [`Lowest of the ${qs.length} quarters shown`] : [])
@@ -235,7 +247,7 @@
     const evSrc = el("event-sources");
     if (events.length) {
       evSrc.append("Marked events: ");
-      events.forEach((e, i) => evSrc.append(`${i ? "; " : ""}${e.label} (`, link(e.source_url, "source"), ")"));
+      events.forEach((e, i) => evSrc.append(`${i ? "; " : ""}${i + 1} ${e.label} (`, link(e.source_url, "source"), ")"));
       evSrc.append(".");
     }
 
@@ -507,7 +519,8 @@
       {
         type: "bar",
         data: {
-          labels: depts.map((d) => d.dept),
+          // Two lines for long names, so narrow charts don't clip them.
+          labels: depts.map((d) => (d.dept.length > 16 ? d.dept.split(" ") : d.dept)),
           datasets: [{ label: "Median to 90th percentile", data: depts.map((d) => [d.median, d.p90]), backgroundColor: GREY, barThickness: 3 }],
         },
         options: {
@@ -653,12 +666,24 @@
 
   // Highlight the section-bar link for the section under the bar.
   const barLinks = [...document.querySelectorAll(".section-bar a")];
+  const reduceMotion = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  // Drop the right-edge fade once the bar is scrolled to its end.
+  const barWrap = document.querySelector(".section-bar .wrap");
+  const markEnd = () => barWrap.classList.toggle("at-end", barWrap.scrollLeft + barWrap.clientWidth >= barWrap.scrollWidth - 2);
+  barWrap.addEventListener("scroll", markEnd, { passive: true });
+  markEnd();
   const observer = new IntersectionObserver(
     (entries) => entries.forEach((e) => {
       if (!e.isIntersecting) return;
       barLinks.forEach((a) => {
-        if (a.getAttribute("href") === `#${e.target.id}`) a.setAttribute("aria-current", "true");
-        else a.removeAttribute("aria-current");
+        if (a.getAttribute("href") !== `#${e.target.id}`) return a.removeAttribute("aria-current");
+        a.setAttribute("aria-current", "true");
+        // Keep the active link in view when the bar scrolls sideways on phones.
+        const bar = a.parentElement;
+        const left = a.getBoundingClientRect().left - bar.getBoundingClientRect().left;
+        if (left < 0 || left + a.offsetWidth > bar.clientWidth) {
+          bar.scrollBy({ left: left - 16, behavior: reduceMotion ? "auto" : "smooth" });
+        }
       });
     }),
     { rootMargin: "-20% 0px -70% 0px" }
