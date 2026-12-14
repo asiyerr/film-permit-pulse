@@ -35,6 +35,14 @@
     return a;
   };
 
+  // One line per caveat in the collapsed "Method notes" panel (section 4).
+  function methodNote(...parts) {
+    const li = document.createElement("li");
+    li.append(...parts);
+    el("method-notes").append(li);
+  }
+  const methodLink = () => link("#method", "Method notes");
+
   /* ---------- Chart helpers ---------- */
 
   // Dashed vertical lines with labels: options.plugins.eventMarks = { marks: [{ index, label }] }
@@ -75,6 +83,23 @@
       ctx.fillStyle = INK;
       meta.data.forEach((bar, i) => ctx.fillText(opts.labels[i], bar.x, bar.y - 6));
       ctx.restore();
+    },
+  };
+
+  // Dots at both ends of floating [start, end] bars: options.plugins.dumbbellEnds = { startColor, endColors: [...] }
+  const dumbbellEnds = {
+    id: "dumbbellEnds",
+    afterDatasetsDraw(chart, _args, opts) {
+      const { ctx, scales } = chart;
+      const ds = chart.data.datasets[0].data;
+      chart.getDatasetMeta(0).data.forEach((bar, i) => {
+        [[ds[i][0], opts.startColor], [ds[i][1], opts.endColors[i]]].forEach(([v, color]) => {
+          ctx.beginPath();
+          ctx.arc(scales.x.getPixelForValue(v), bar.y, 6, 0, 2 * Math.PI);
+          ctx.fillStyle = color;
+          ctx.fill();
+        });
+      });
     },
   };
 
@@ -158,12 +183,9 @@
 
     const bd = filmla.latest_breakdown;
     const changes = bd.categories.map((c) => (c.shoot_days / c.prior_year - 1) * 100);
-    const growers = bd.categories.filter((_, i) => changes[i] > 0);
-    const plural = { Feature: "features", Television: "television", Commercials: "commercials", Other: "other shoots" };
-    el("breakdown-title").textContent =
-      growers.length === 1
-        ? `Only ${plural[growers[0].category] || growers[0].category} grew, ${qLabel(bd.compare_quarter)} to ${qLabel(bd.quarter)}`
-        : `Shoot days by category, ${qLabel(bd.quarter)} vs ${qLabel(bd.compare_quarter)}`;
+    const other = bd.categories.find((c) => c.category === "Other");
+    const otherShare = ((other.shoot_days / latest.shoot_days) * 100).toFixed(0);
+    el("breakdown-title").textContent = `Small "Other" shoots were ${otherShare}% of ${qLabel(bd.quarter)} shoot days`;
     el("breakdown-source").append("Source: ", link(bd.source_url, bd.source_title));
     chart(
       "chart-breakdown",
@@ -191,6 +213,7 @@
     );
 
     const fy = filmla.five_year;
+    el("five-year-title").textContent = `${qLabel(fy.published.quarter)} vs its five-year average`;
     const big = document.createElement("div");
     big.className = "big";
     big.textContent = pct(fy.published.pct_vs_avg);
@@ -203,29 +226,32 @@
     );
     const foot = document.createElement("p");
     foot.className = "note";
-    foot.append(
-      `FilmLA has not published this figure for ${qLabel(fy.computed.quarter)}. The same method gives ${pct(fy.computed.pct_vs_avg)}, computed here (`,
-      link(fy.computed.source_url, "2021–2022 values"),
-      ")."
-    );
+    foot.append(`${qLabel(fy.computed.quarter)} is not yet published; the same method gives ${pct(fy.computed.pct_vs_avg)}. `, methodLink());
     el("five-year").append(big, bigLabel, foot);
-
-    const byQ = Object.fromEntries(qs.map((q) => [q.quarter, q.shoot_days]));
-    const prevYearQ = latest.quarter.replace(/^\d{4}/, (y) => String(+y - 1));
-    const yoy = (latest.shoot_days / byQ[prevYearQ] - 1) * 100;
-    const minQ = qs.reduce((a, b) => (b.shoot_days < a.shoot_days ? b : a));
-    const other = bd.categories.find((c) => c.category === "Other");
-    const otherShare = (other.shoot_days / latest.shoot_days) * 100;
+    const base = Object.entries(fy.computed.baseline_quarters).map(([q, n]) => `${qLabel(q)} ${fmt(n)}`).join(", ");
+    methodNote(
+      "Shoot days are FilmLA's count of on-location production days in the areas it serves; sound-stage work is not included. ",
+      `The five-year figure compares a quarter with the average of the same quarter over the previous five years. FilmLA published ${pct(fy.published.pct_vs_avg)} for ${qLabel(fy.published.quarter)}. `,
+      `For ${qLabel(fy.computed.quarter)} this page computes ${pct(fy.computed.pct_vs_avg)} against an average of ${fmt(Math.round(fy.computed.baseline_avg))} (${base}); this figure is not published by FilmLA. `,
+      "2021 and 2022 values: ",
+      link(fy.computed.source_url, "FilmLA 2024 Q4/YTD report"),
+      "."
+    );
 
     const takeaways = [
-      `${qLabel(latest.quarter)} logged ${fmt(latest.shoot_days)} shoot days, ${minQ === latest ? "the lowest of the quarters shown" : `against a low of ${fmt(minQ.shoot_days)} in ${qLabel(minQ.quarter)}`}. That is ${dropFromFirst}% below ${qLabel(first.quarter)} and ${Math.abs(yoy).toFixed(1)}% below ${qLabel(prevYearQ)}.`,
-      `The decline continued after the 2023 strikes ended and after the state tax credit was expanded. Features were the only category to grow year over year in ${qLabel(bd.quarter)}, and commercials, which do not qualify for the credit, fell the most.`,
-      `Small shoots in FilmLA's "Other" category (stills, student films, documentaries, online content) made up ${otherShare.toFixed(0)}% of shoot days. A faster, cheaper path for low-impact permits would reach a large share of permitted activity.`,
+      ["Why permitting matters.", "Strikes, tax credits and studio budgets are outside the City's control. How fast and how costly a permit is are not."],
+      [null, `The decline continued after the 2023 strikes ended and after the state tax credit was expanded. Features were the only category to grow year over year in ${qLabel(bd.quarter)}, and commercials, which do not qualify for the credit, fell the most.`],
+      [null, `Small shoots in FilmLA's "Other" category (stills, student films, documentaries, online content) made up ${otherShare}% of shoot days. A faster, cheaper path for low-impact permits would reach a large share of permitted activity.`],
     ];
     const ul = el("takeaways");
-    takeaways.forEach((t) => {
+    takeaways.forEach(([lead, text]) => {
       const li = document.createElement("li");
-      li.textContent = t;
+      if (lead) {
+        const b = document.createElement("strong");
+        b.textContent = lead;
+        li.append(b, " ");
+      }
+      li.append(text);
       ul.append(li);
     });
 
@@ -237,7 +263,7 @@
     });
   }
 
-  /* ---------- Section 3a: West Hollywood ---------- */
+  /* ---------- Section 4: West Hollywood precedent ---------- */
 
   // Ordered rules: first match wins. Raw labels are free text with many spellings.
   const WEHO_GROUPS = [
@@ -341,10 +367,13 @@
       },
       "Bar chart of West Hollywood permits per year: " + Object.entries(years).map(([y, n]) => `${y} ${n}`).join(", ") + "."
     );
-    el("weho-years-note").textContent =
-      `Counts distinct permit numbers (${fmt(permits.size)} in total), dated by each permit's earliest listed date. ` +
-      `${snapYear} is year to date. ${excluded} permits with no date, or a date outside 2017–${snapYear}, are left out. ` +
-      `The dataset does not say whether this date is the filming date or the issue date. 2020 reflects the COVID-19 production shutdown.`;
+    el("weho-years-note").append(`${fmt(permits.size)} distinct permits; ${snapYear} is year to date; 2020 reflects the COVID-19 shutdown. `, methodLink());
+    methodNote(
+      `West Hollywood: each distinct permit number is counted once (${fmt(permits.size)} in total) and dated by its earliest listed date. `,
+      `${excluded} permits with no date, or a date outside 2017–${snapYear}, are left out. `,
+      "The dataset does not say whether this date is the filming date or the issue date. ",
+      'Streets come from the address field; entries without a street number, such as "All Commercial Areas", are left out.'
+    );
 
     const groups = {};
     const mapping = {};
@@ -399,12 +428,16 @@
     );
   }
 
-  /* ---------- Section 3b: synthetic tracker ---------- */
+  /* ---------- Section 3: synthetic tracker ---------- */
 
   function renderSynthetic(syn) {
     const asOf = syn.as_of;
-    el("syn-meta").textContent =
-      `${syn.permits.length} made-up permits, generated with a fixed seed (${syn.seed}) and shown as of ${asOf}. All durations are in ${syn.units}.`;
+    const asOfText = parseDate(asOf).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
+    el("syn-meta").append(
+      `${syn.permits.length} made-up permits, as of ${asOfText}. Targets follow the lead times in `,
+      link("#journey", "Section 2"),
+      `: ${syn.target_rule}.`
+    );
 
     const issued = syn.permits.filter((p) => p.issued);
     const issueDays = issued.map((p) => daysBetween(p.submitted, p.issued));
@@ -412,22 +445,28 @@
     const open = syn.permits.filter((p) => !p.issued);
     const overdue = open.filter((p) => p.status === "overdue");
 
+    const goals = syn.goals;
+    const medianDays = median(issueDays);
+    const withinPct = Math.round((withinTarget / issued.length) * 100);
     const kpis = [
-      [`${median(issueDays)} days`, "Median time from submission to issue", false],
-      [`${Math.round((withinTarget / issued.length) * 100)}%`, "Issued within their target time", false],
-      [`${overdue.length} of ${open.length}`, "Open permits currently past their target", overdue.length > 0],
+      { value: `${medianDays} days`, label: "Median time from submission to issue", goal: `${goals.median_days} days or less`, met: medianDays <= goals.median_days },
+      { value: `${withinPct}%`, label: "Issued within their target time", goal: `${goals.within_target_pct}%`, met: withinPct >= goals.within_target_pct },
+      { value: `${overdue.length} of ${open.length}`, label: "Open permits currently past their target", goal: "0 overdue", met: overdue.length === 0 },
     ];
     const kBox = el("kpis");
-    kpis.forEach(([value, label, bad]) => {
+    kpis.forEach((k) => {
       const div = document.createElement("div");
       div.className = "kpi";
       const v = document.createElement("div");
-      v.className = "value" + (bad ? " bad" : "");
-      v.textContent = value;
+      v.className = "value" + (k.met ? "" : " bad");
+      v.textContent = k.value;
       const l = document.createElement("div");
       l.className = "label";
-      l.textContent = label;
-      div.append(v, l);
+      l.textContent = k.label;
+      const g = document.createElement("div");
+      g.className = "goal" + (k.met ? "" : " bad");
+      g.textContent = `Goal: ${k.goal} · ${k.met ? "met" : "missed"}`;
+      div.append(v, l, g);
       kBox.append(div);
     });
 
@@ -446,36 +485,39 @@
         type: "bar",
         data: {
           labels: depts.map((d) => d.dept),
-          datasets: [
-            { label: "Median (typical)", data: depts.map((d) => d.median), backgroundColor: GREY },
-            {
-              label: "90th percentile (slow cases)",
-              data: depts.map((d) => d.p90),
-              backgroundColor: depts.map((d) => (d === slowest ? BAD : ACCENT)),
-            },
-          ],
+          datasets: [{ label: "Median to 90th percentile", data: depts.map((d) => [d.median, d.p90]), backgroundColor: GREY, barThickness: 3 }],
         },
         options: {
           indexAxis: "y",
+          layout: { padding: { right: 8 } },
           plugins: {
-            legend: {
-              position: "bottom",
-              // Per-bar colors would make the legend swatch take the slowest bar's color.
-              labels: {
-                generateLabels(c) {
-                  const items = Chart.defaults.plugins.legend.labels.generateLabels(c);
-                  items[1].fillStyle = items[1].strokeStyle = ACCENT;
-                  return items;
-                },
+            legend: { display: false },
+            dumbbellEnds: { startColor: GREY, endColors: depts.map((d) => (d === slowest ? BAD : ACCENT)) },
+            tooltip: {
+              callbacks: {
+                label: (ctx) => `Median ${depts[ctx.dataIndex].median}, 90th percentile ${depts[ctx.dataIndex].p90} days`,
+                afterLabel: (ctx) => `${depts[ctx.dataIndex].n} completed reviews`,
               },
             },
-            tooltip: { callbacks: { afterLabel: (ctx) => `${depts[ctx.dataIndex].n} completed reviews` } },
           },
-          scales: { x: { beginAtZero: true, title: { display: true, text: "Review days (synthetic)" } } },
+          scales: {
+            x: { beginAtZero: true, suggestedMax: slowest.p90 + 1, title: { display: true, text: "Review days (synthetic)" } },
+            y: { grid: { display: false } },
+          },
         },
+        plugins: [dumbbellEnds],
       },
-      "Synthetic data. Horizontal bar chart of review days by department, median and 90th percentile: " +
+      "Synthetic data. Chart of review days by department, from median to 90th percentile: " +
         depts.map((d) => `${d.dept} median ${d.median}, 90th percentile ${d.p90}`).join("; ") + "."
+    );
+    methodNote(
+      "Percentiles use the nearest-rank method: the 90th percentile is the review time that 1 in 10 reviews exceeds. ",
+      "Bottlenecks show up in that tail more than in the typical case."
+    );
+    methodNote(
+      `Synthetic data: ${syn.permits.length} permits generated by scripts/generate_synthetic.py with a fixed seed (${syn.seed}), so every run gives the same data. `,
+      `Shown as of ${asOf}; all durations are in ${syn.units}. Targets are ${syn.target_rule}. `,
+      "The goals on the summary cards are illustrative, not City policy."
     );
 
     renderTable(open, asOf);
@@ -526,7 +568,7 @@
         cell(tr, [r.submitted]);
         cell(tr, age);
         cell(tr, [String(r.target_days)], "numeric");
-        cell(tr, [r.waiting], "wrap-cell");
+        cell(tr, [r.waiting], "wrap-cell waiting");
         tbody.append(tr);
       });
       el("table-count").textContent = `Showing ${shown.length} of ${matching.length} matching open permits`;
@@ -570,6 +612,11 @@
     );
   }
   renderProduction(DATA.filmla);
-  renderWeho(DATA.weho);
   renderSynthetic(DATA.synthetic);
+  renderWeho(DATA.weho);
+
+  const openMethod = () => { if (location.hash === "#method") el("method").open = true; };
+  document.addEventListener("click", (e) => { if (e.target.closest('a[href="#method"]')) el("method").open = true; });
+  window.addEventListener("hashchange", openMethod);
+  openMethod();
 })();

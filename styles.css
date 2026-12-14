@@ -248,6 +248,13 @@ a.fbadge:hover { background: var(--accent); }
 .kpi .value { font-size: 2rem; font-weight: 700; line-height: 1.1; color: var(--ink); }
 .kpi .value.bad { color: var(--bad); }
 .kpi .label { color: var(--ink-soft); font-size: 0.9rem; }
+.kpi .goal { margin-top: 0.4rem; font-size: 0.82rem; font-weight: 600; color: var(--ink-soft); }
+.kpi .goal.bad { color: var(--bad); }
+
+.dot { display: inline-block; width: 0.7rem; height: 0.7rem; border-radius: 50%; vertical-align: -0.05rem; margin: 0 0.15rem 0 0.4rem; }
+.dot:first-child { margin-left: 0; }
+.dot-median { background: var(--grey-series); }
+.dot-p90 { background: var(--accent); }
 
 .filters { display: flex; flex-wrap: wrap; gap: 0.75rem 1.25rem; align-items: end; margin-bottom: 0.75rem; font-size: 0.9rem; }
 .filters label { display: flex; flex-direction: column; gap: 0.2rem; font-weight: 600; }
@@ -259,6 +266,7 @@ table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
 th, td { text-align: left; padding: 0.45rem 0.5rem; border-bottom: 1px solid var(--line); white-space: nowrap; }
 th.numeric, td.numeric { text-align: right; }
 td.wrap-cell { white-space: normal; min-width: 12rem; }
+td.waiting { font-weight: 600; color: var(--ink); }
 th button {
   font: inherit;
   font-weight: 600;
@@ -286,7 +294,18 @@ tr.overdue td:first-child { box-shadow: inset 3px 0 0 var(--bad); }
   cursor: pointer;
 }
 
-.ask li { margin-bottom: 0.45rem; max-width: 72ch; }
+.ask-table { margin: 0.75rem 0 1rem; font-size: 0.95rem; }
+.ask-table th, .ask-table td { white-space: normal; vertical-align: top; padding: 0.55rem 0.6rem; }
+.ask-table thead th { font-size: 0.85rem; color: var(--ink-soft); }
+.ask-table tbody th { font-weight: 700; color: var(--ink); width: 34%; }
+.ask-table td:last-child { color: var(--accent); font-weight: 600; }
+/* Phones: each field becomes a labeled block. */
+@media (max-width: 719px) {
+  .ask-table thead { display: none; }
+  .ask-table tr { display: block; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+  .ask-table tbody th, .ask-table td { display: block; width: auto; border: 0; padding: 0.1rem 0; }
+  .ask-table td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--ink-soft); }
+}
 
 .phases { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
 .phases li { display: grid; grid-template-columns: 1fr; gap: 0.1rem; border-left: 3px solid var(--accent); padding: 0.2rem 0 0.2rem 0.9rem; max-width: 72ch; }
@@ -301,6 +320,7 @@ tr.overdue td:first-child { box-shadow: inset 3px 0 0 var(--bad); }
 @media (min-width: 720px) {
   h1 { font-size: 2.6rem; }
   .grid-2 { grid-template-columns: 1fr 1fr; }
+  .grid-2.wide-left { grid-template-columns: 2fr 1fr; }
   .friction-grid { grid-template-columns: 1fr 1fr; }
   .kpis { grid-template-columns: repeat(3, 1fr); }
   .mapping { grid-template-columns: 1fr 1fr; }

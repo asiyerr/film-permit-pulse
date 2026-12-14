@@ -61,14 +61,14 @@
         <p class="source" id="event-sources"></p>
       </figure>
 
-      <div class="grid-2">
+      <div class="grid-2 wide-left">
         <figure class="card">
           <figcaption id="breakdown-title">Shoot days by category</figcaption>
           <div class="chart-box"><canvas id="chart-breakdown" role="img"></canvas></div>
           <p class="source" id="breakdown-source"></p>
         </figure>
         <div class="card stat-card">
-          <h3>Against the five-year average</h3>
+          <h3 id="five-year-title">Against the five-year average</h3>
           <div id="five-year"></div>
         </div>
       </div>
@@ -202,39 +202,6 @@
     <section id="tracker" aria-labelledby="h-tracker">
       <h2 id="h-tracker"><span class="num">3</span> Turnaround tracker</h2>
 
-      <h3 class="sub">a) Real data: West Hollywood shows permits can be published</h3>
-      <p class="lede">
-        West Hollywood publishes every film permit as open data, which shows that publishing permit records is practical.
-        What its data lacks is timing: there is no submitted, reviewed or issued timestamp, so it cannot show turnaround.
-        That missing timing is exactly what LA would need to collect.
-        <span id="weho-meta"></span>
-      </p>
-
-      <figure class="card">
-        <figcaption id="weho-years-title">West Hollywood film permits per year</figcaption>
-        <div class="chart-box"><canvas id="chart-weho-years" role="img"></canvas></div>
-        <p class="note" id="weho-years-note"></p>
-      </figure>
-
-      <details class="more" id="weho-more">
-        <summary>More from the West Hollywood data: categories and most-filmed streets</summary>
-        <div class="grid-2">
-          <figure class="card">
-            <figcaption id="weho-cats-title">Permits by category, all years</figcaption>
-            <div class="chart-box"><canvas id="chart-weho-cats" role="img"></canvas></div>
-          </figure>
-          <figure class="card">
-            <figcaption id="weho-streets-title">Most-filmed streets</figcaption>
-            <div class="chart-box"><canvas id="chart-weho-streets" role="img"></canvas></div>
-            <p class="note">The street is taken from the <code>address</code> field. Entries without a street number, such as "All Commercial Areas", are left out.</p>
-          </figure>
-        </div>
-        <h4>How the raw categories were grouped</h4>
-        <p class="note">The dataset's <code>category</code> field has many free-text spellings. They are grouped as follows (raw label: permit count).</p>
-        <div id="weho-mapping" class="mapping"></div>
-      </details>
-
-      <h3 class="sub">b) What LA could track</h3>
       <div class="synthetic-zone">
         <p class="banner" role="note">
           <span class="badge-syn">Synthetic</span>
@@ -247,7 +214,11 @@
         <figure class="card">
           <figcaption><span class="badge-syn">Synthetic</span> <span id="depts-title">Review days by department</span></figcaption>
           <div class="chart-box"><canvas id="chart-depts" role="img"></canvas></div>
-          <p class="note">The 90th percentile is the review time that 1 in 10 permits exceeds. Bottlenecks show up in that tail, not in the typical case.</p>
+          <p class="note">
+            <span class="dot dot-median"></span> Typical review (median)
+            <span class="dot dot-p90"></span> Slow case: 1 in 10 reviews takes longer.
+            <a href="#method">Method notes</a>
+          </p>
         </figure>
 
         <div class="card">
@@ -273,7 +244,7 @@
                   <th scope="col" data-key="category"><button type="button">Category</button></th>
                   <th scope="col" data-key="submitted"><button type="button">Submitted</button></th>
                   <th scope="col" data-key="age"><button type="button">Days open</button></th>
-                  <th scope="col" data-key="target_days" class="numeric"><button type="button">Target</button></th>
+                  <th scope="col" data-key="target_days" class="numeric"><button type="button">Target (days)</button></th>
                   <th scope="col" data-key="waiting"><button type="button">Waiting on</button></th>
                 </tr>
               </thead>
@@ -288,16 +259,57 @@
     <!-- Section 4 -->
     <section id="ask" aria-labelledby="h-ask">
       <h2 id="h-ask"><span class="num">4</span> The data ask</h2>
-      <p class="lede">The tracker above needs only six fields for each permit. In plain language, a Film Office would need:</p>
-      <ol class="ask">
-        <li><strong>A permit ID and production category</strong> for every application, so trends can be split by type of shoot.</li>
-        <li><strong>The date and time each application was submitted and paid for</strong>, so the clock starts in the same place for everyone.</li>
-        <li><strong>When each department started and finished its review</strong> (LAFD, LAPD, LADOT, Recreation &amp; Parks, notification), so the slowest step can be seen.</li>
-        <li><strong>The target turnaround for each permit</strong>, set from the published lead times and the activities requested.</li>
-        <li><strong>The date the permit was issued, and its current status</strong>, so overdue permits show up while there is still time to act.</li>
-        <li><strong>Every change and its reason</strong>, so the cost of short-notice changes can be measured.</li>
-      </ol>
-      <p>None of this needs personal data. The aggregate figures could be published as open data, as West Hollywood already does.</p>
+      <p class="lede">The tracker above runs on six fields for each permit, and every one of them is used.</p>
+      <table class="ask-table">
+        <thead>
+          <tr><th scope="col">Field</th><th scope="col">Why</th><th scope="col">What it powers here</th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Permit ID and production category</th><td data-label="Why">Split trends by type of shoot</td><td data-label="Powers">Category filter</td></tr>
+          <tr><th scope="row">Date and time submitted and paid</th><td data-label="Why">Start the clock in the same place for everyone</td><td data-label="Powers">Days open, median time to issue</td></tr>
+          <tr><th scope="row">Each department's review start and finish</th><td data-label="Why">See the slowest step</td><td data-label="Powers">Department chart, “Waiting on”</td></tr>
+          <tr><th scope="row">Target turnaround for the permit</th><td data-label="Why">Define “on time” from published lead times</td><td data-label="Powers">% within target, overdue flags</td></tr>
+          <tr><th scope="row">Issue date and current status</th><td data-label="Why">Catch overdue permits while there is time to act</td><td data-label="Powers">Overdue count, open-permits table</td></tr>
+          <tr><th scope="row">Every change and its reason</th><td data-label="Why">Measure the cost of short-notice changes</td><td data-label="Powers">Friction point <a class="fbadge" href="#f2">F2</a> (next step)</td></tr>
+        </tbody>
+      </table>
+      <p>None of this needs personal data. The aggregate figures could be published as open data.</p>
+
+      <h3 class="sub">Precedent: West Hollywood already publishes its permits</h3>
+      <p class="lede">
+        West Hollywood publishes every film permit as open data, but with no submitted, reviewed or issued timestamps,
+        so it cannot show turnaround. LA would publish the same records and add the timestamps.
+        <span id="weho-meta"></span>
+      </p>
+
+      <figure class="card">
+        <figcaption id="weho-years-title">West Hollywood film permits per year</figcaption>
+        <div class="chart-box"><canvas id="chart-weho-years" role="img"></canvas></div>
+        <p class="note" id="weho-years-note"></p>
+      </figure>
+
+      <details class="more" id="weho-more">
+        <summary>More from the West Hollywood data: categories and most-filmed streets</summary>
+        <div class="grid-2">
+          <figure class="card">
+            <figcaption id="weho-cats-title">Permits by category, all years</figcaption>
+            <div class="chart-box"><canvas id="chart-weho-cats" role="img"></canvas></div>
+          </figure>
+          <figure class="card">
+            <figcaption id="weho-streets-title">Most-filmed streets</figcaption>
+            <div class="chart-box"><canvas id="chart-weho-streets" role="img"></canvas></div>
+          </figure>
+        </div>
+        <h4>How the raw categories were grouped</h4>
+        <p class="note">The dataset's <code>category</code> field has many free-text spellings. They are grouped as follows (raw label: permit count).</p>
+        <div id="weho-mapping" class="mapping"></div>
+      </details>
+
+
+      <details class="sources" id="method">
+        <summary>Method notes</summary>
+        <ul id="method-notes"></ul>
+      </details>
     </section>
 
     <!-- Section 5 -->
