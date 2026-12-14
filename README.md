@@ -47,7 +47,7 @@ For production use, the next steps would be a scheduled job (for example a GitHu
 | West Hollywood film permits | [WeHo Filming Activity](https://data.weho.org/d/xd5y-dzvf), City of West Hollywood | CC0 1.0 (public domain) | `snapshot_date` in `data/weho_permits.json` |
 | Synthetic City of LA permits | `scripts/generate_synthetic.py` | Synthetic, for illustration only | Seed 2026, as of 2026-12-11 |
 
-The five-year comparison for Q3 2026 is computed by this project with FilmLA's method, which averages the same quarter over the previous five years. The page labels it as computed and shows FilmLA's published Q2 2026 figure beside it.
+The page leads with FilmLA's published five-year comparison (Q2 2026). A Q3 2026 figure, computed by this project with FilmLA's method, appears only as a labeled footnote. The events marked on the quarterly chart (the 2023 strikes and the 2025 tax-credit expansion) are listed in `events` in `data/filmla_quarterly.json`, each with its source.
 
 ## Refresh and regenerate
 
@@ -62,7 +62,7 @@ python3 scripts/generate_synthetic.py
 python3 scripts/bundle_data.py
 ```
 
-To add a new FilmLA quarter, append a row to `data/filmla_quarterly.json` with its `source_url`, update `latest_breakdown` if the release has category figures, and run the bundler.
+To add a new FilmLA quarter, append a row to `data/filmla_quarterly.json` with its `source_url`, update `latest_breakdown` if the release has category figures, add any context event to `events`, and run the bundler.
 
 To preview, open `index.html` directly, or run `python3 -m http.server` and visit http://localhost:8000.
 
