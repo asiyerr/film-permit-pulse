@@ -4,7 +4,7 @@ A prototype for faster, more predictable film permitting in Los Angeles.
 
 This is a single static page. It shows what a city Film Office could track: on-location production trends from FilmLA's published reports, a researched map of how a City of LA film permit moves, real permit data from West Hollywood, and a turnaround tracker built on clearly labeled synthetic data.
 
-Live page: https://asiyerr.github.io/la-mayor-dashboard/ (once GitHub Pages is enabled for this repository)
+Live page: https://asiyerr.github.io/film-permit-pulse/
 
 Independent prototype by Aditya Iyer. Not affiliated with or endorsed by the City of Los Angeles or FilmLA.
 
