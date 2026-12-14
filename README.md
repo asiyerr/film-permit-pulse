@@ -64,6 +64,13 @@ python3 scripts/bundle_data.py
 
 To add a new FilmLA quarter, append a row to `data/filmla_quarterly.json` with its `source_url`, update `latest_breakdown` if the release has category figures, add any context event to `events`, and run the bundler.
 
+The link-preview image, `assets/og.png`, is rendered from `scripts/og_card.html`. Re-render it when its headline figure changes:
+
+```bash
+"/Applications/Google Chrome.app/Contents/MacOS/Google Chrome" --headless=new --hide-scrollbars \
+  --window-size=1200,630 --screenshot="$PWD/assets/og.png" "file://$PWD/scripts/og_card.html"
+```
+
 To preview, open `index.html` directly, or run `python3 -m http.server` and visit http://localhost:8000.
 
 ## Repeating the method

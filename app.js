@@ -123,19 +123,11 @@
     const first = qs[0];
     const latest = qs[qs.length - 1];
     const fy = filmla.five_year;
-    const byQ = Object.fromEntries(qs.map((q) => [q.quarter, q.shoot_days]));
-    const prevYearQ = latest.quarter.replace(/^\d{4}/, (y) => String(+y - 1));
-    const yoy = (latest.shoot_days / byQ[prevYearQ] - 1) * 100;
 
     // Lead with FilmLA's seasonally like-for-like comparison, not a Q1-to-Q3 drop.
     const lead = document.createElement("strong");
-    lead.textContent = `Filming is ${Math.abs(fy.published.pct_vs_avg)}% below its five-year average.`;
-    el("sum-production").append(
-      lead,
-      ` That is FilmLA's published comparison of ${qLabel(fy.published.quarter)} on-location shoot days with the average ${fy.published.quarter.slice(5)} of the previous five years (`,
-      link(fy.published.source_url, "source"),
-      `). ${qLabel(latest.quarter)} had ${fmt(latest.shoot_days)} shoot days, ${Math.abs(yoy).toFixed(1)}% ${yoy < 0 ? "fewer" : "more"} than ${qLabel(prevYearQ)}.`
-    );
+    lead.textContent = `LA filming is ${Math.abs(fy.published.pct_vs_avg)}% below its five-year average.`;
+    el("sum-production").append(lead, ` FilmLA, ${qLabel(fy.published.quarter)} (`, link(fy.published.source_url, "source"), ").");
 
     const quarterIndex = Object.fromEntries(qs.map((q, i) => [q.quarter, i]));
     const events = (filmla.events || []).filter((e) => e.quarter in quarterIndex);
@@ -245,9 +237,9 @@
     );
 
     const takeaways = [
-      "Permit speed and cost are among the few causes of this decline that the City controls directly.",
-      `The decline continued after the 2023 strikes ended and after the state tax credit was expanded. Features were the only category to grow year over year in ${qLabel(bd.quarter)}, and commercials, which do not qualify for the credit, fell the most.`,
-      `FilmLA's "Other" category covers stills, student films, documentaries and online content. A faster, cheaper path for these low-impact permits would reach the largest category of shoot days.`,
+      "Permit speed and cost are among the few causes of this decline the City controls directly.",
+      "The decline continued after the 2023 strikes and the 2025 tax-credit expansion; commercials, which do not qualify for the credit, fell most.",
+      `Small "Other" shoots (stills, student films, documentaries, online content) are the largest category, so a low-impact permit path would reach the most shoots.`,
     ];
     const ul = el("takeaways");
     takeaways.forEach((text) => {
@@ -435,9 +427,9 @@
     const asOf = syn.as_of;
     const asOfText = parseDate(asOf).toLocaleDateString("en-US", { month: "short", day: "numeric", year: "numeric", timeZone: "UTC" });
     el("syn-meta").append(
-      ` ${syn.permits.length} made-up permits, as of ${asOfText}. Targets follow the lead times in `,
+      ` ${syn.permits.length} made-up permits as of ${asOfText}; targets follow `,
       link("#journey", "Section 2"),
-      `: ${syn.target_rule}.`
+      "'s lead times (6 days, or 8 with Rec & Parks or LAPD)."
     );
 
     const issued = syn.permits.filter((p) => p.issued);
@@ -565,10 +557,10 @@
           age.push(late);
         }
         cell(tr, [r.permit_id]);
-        cell(tr, [r.category]);
-        cell(tr, [r.submitted]);
+        cell(tr, [r.category], "narrow-hide");
+        cell(tr, [r.submitted], "narrow-hide");
         cell(tr, age);
-        cell(tr, [String(r.target_days)], "numeric");
+        cell(tr, [String(r.target_days)], "numeric narrow-hide");
         cell(tr, [r.waiting], "wrap-cell waiting");
         tbody.append(tr);
       });
@@ -616,8 +608,16 @@
   renderSynthetic(DATA.synthetic);
   renderWeho(DATA.weho);
 
-  const openMethod = () => { if (location.hash === "#method") el("method").open = true; };
-  document.addEventListener("click", (e) => { if (e.target.closest('a[href="#method"]')) el("method").open = true; });
-  window.addEventListener("hashchange", openMethod);
-  openMethod();
+  // Open every collapsed <details> around a linked target, so in-page links never land on hidden content.
+  function revealHash(hash) {
+    const target = hash.length > 1 && document.getElementById(decodeURIComponent(hash.slice(1)));
+    if (!target) return;
+    for (let d = target.closest("details"); d; d = d.parentElement && d.parentElement.closest("details")) d.open = true;
+  }
+  document.addEventListener("click", (e) => {
+    const a = e.target.closest('a[href^="#"]');
+    if (a) revealHash(a.getAttribute("href"));
+  });
+  window.addEventListener("hashchange", () => revealHash(location.hash));
+  revealHash(location.hash);
 })();

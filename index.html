@@ -3,8 +3,16 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Film Permit Pulse: a prototype for faster, more predictable film permitting in Los Angeles</title>
-  <meta name="description" content="Independent prototype showing what a Los Angeles Film Office could track to make film permitting faster and more predictable.">
+  <title>Film Permit Pulse: a prototype LA Film Office dashboard</title>
+  <meta name="description" content="A one-person prototype of the dashboard a Los Angeles Film Office could use to show how long film permits take. The filming figures are real; the permit timings are made up, because the City does not publish them.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Film Permit Pulse: a prototype LA Film Office dashboard">
+  <meta property="og:description" content="A one-person prototype of the dashboard a Los Angeles Film Office could use to show how long film permits take. The filming figures are real; the permit timings are made up, because the City does not publish them.">
+  <meta property="og:url" content="https://asiyerr.github.io/la-mayor-dashboard/">
+  <meta property="og:image" content="https://asiyerr.github.io/la-mayor-dashboard/assets/og.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -12,7 +20,7 @@
     <div class="wrap">
       <p class="eyebrow">Independent prototype</p>
       <h1>Film Permit Pulse</h1>
-      <p class="subtitle">A prototype for faster, more predictable film permitting in Los Angeles</p>
+      <p class="subtitle">A one-person prototype of the dashboard a Los Angeles Film Office could use to show how long film permits take. The filming figures are real; the permit timings are made up, because the City does not publish them.</p>
       <p class="byline">By Aditya Iyer, December 2026</p>
     </div>
   </header>
@@ -116,6 +124,8 @@
         </li>
       </ol>
 
+      <details class="more" id="journey-details">
+        <summary>Step by step, and four likely friction points</summary>
       <h3>Step by step</h3>
       <ol class="rail">
         <li class="rail-group">
@@ -192,6 +202,7 @@
           <p>Some fees are invoiced in MyFilmLA and some are paid to providers directly, so no one sees the full bill. One total per permit gives the real cost of a shoot day, and shows how much harder it falls on small productions.</p>
         </div>
       </div>
+      </details>
     </section>
 
     <!-- Section 3 -->
@@ -201,7 +212,7 @@
       <div class="synthetic-zone">
         <p class="banner" role="note">
           <span class="badge-syn">Synthetic</span>
-          <strong>Synthetic data for illustration.</strong> The City of LA does not publish permit-level timing data.
+          <strong>Synthetic data for illustration.</strong>
           <span id="syn-meta"></span>
         </p>
 
@@ -237,10 +248,10 @@
               <thead>
                 <tr>
                   <th scope="col" data-key="permit_id"><button type="button">Permit</button></th>
-                  <th scope="col" data-key="category"><button type="button">Category</button></th>
-                  <th scope="col" data-key="submitted"><button type="button">Submitted</button></th>
+                  <th scope="col" data-key="category" class="narrow-hide"><button type="button">Category</button></th>
+                  <th scope="col" data-key="submitted" class="narrow-hide"><button type="button">Submitted</button></th>
                   <th scope="col" data-key="age"><button type="button">Days open</button></th>
-                  <th scope="col" data-key="target_days" class="numeric"><button type="button">Target (days)</button></th>
+                  <th scope="col" data-key="target_days" class="numeric narrow-hide"><button type="button">Target (days)</button></th>
                   <th scope="col" data-key="waiting"><button type="button">Waiting on</button></th>
                 </tr>
               </thead>
@@ -318,6 +329,7 @@
         <li><span class="phase-when">Months 3–5</span> <span>Stand up the tracker on real timestamps, so overdue permits are visible while there is still time to act.</span></li>
         <li><span class="phase-when">Month 6</span> <span>Publish whether turnaround is improving, and apply the same method to business licensing and procurement.</span></li>
       </ol>
+      <p class="cta">If this is useful, I would welcome 20 minutes to walk through it: <a href="mailto:adi@asiyer.xyz">adi@asiyer.xyz</a></p>
     </section>
   </main>
 

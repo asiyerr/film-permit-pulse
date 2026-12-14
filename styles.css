@@ -60,7 +60,7 @@ code { font-size: 0.9em; background: var(--bg-soft); padding: 0 0.25em; border-r
   font-weight: 600;
 }
 h1 { font-size: 2.2rem; line-height: 1.15; margin: 0.3rem 0 0.2rem; }
-.subtitle { margin: 0; font-size: 1.15rem; color: var(--ink-soft); }
+.subtitle { margin: 0; max-width: 62ch; font-size: 1.1rem; color: var(--ink); }
 .byline { margin: 0.75rem 0 0; font-size: 0.9rem; color: var(--ink-soft); }
 
 /* Sections */
@@ -300,6 +300,11 @@ tr.overdue td:first-child { box-shadow: inset 3px 0 0 var(--bad); }
 .ask-table td:last-child { color: var(--accent); font-weight: 600; }
 /* Phones: each field becomes a labeled block. */
 @media (max-width: 719px) {
+  /* Open-permits table keeps Permit, Days open and Waiting on. */
+  .narrow-hide { display: none; }
+  td.wrap-cell { min-width: 0; }
+  #open-table th, #open-table td { white-space: normal; padding: 0.45rem 0.35rem; }
+  #open-table td:first-child { white-space: nowrap; }
   .ask-table thead { display: none; }
   .ask-table tr { display: block; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
   .ask-table tbody th, .ask-table td { display: block; width: auto; border: 0; padding: 0.1rem 0; }
@@ -309,6 +314,7 @@ tr.overdue td:first-child { box-shadow: inset 3px 0 0 var(--bad); }
 .phases { list-style: none; padding: 0; margin: 0; display: grid; gap: 0.6rem; }
 .phases li { display: grid; grid-template-columns: 1fr; gap: 0.1rem; border-left: 3px solid var(--accent); padding: 0.2rem 0 0.2rem 0.9rem; max-width: 72ch; }
 .phase-when { font-weight: 700; }
+.cta { margin: 1.5rem 0 0; max-width: 72ch; padding: 0.8rem 1rem; border-left: 3px solid var(--accent); background: var(--bg-soft); font-weight: 600; }
 
 /* Footer */
 .site-footer { background: var(--bg-soft); border-top: 1px solid var(--line); padding: 2rem 0 2.5rem; font-size: 0.92rem; }
