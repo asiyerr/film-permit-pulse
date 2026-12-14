@@ -10,6 +10,7 @@
   const BAD = token("--bad");
   const INK = token("--ink");
   const INK_SOFT = token("--ink-soft");
+  const LINE = token("--line");
   const FONT = token("--font");
   const DAY_MS = 86400000;
   const TABLE_LIMIT = 10;
@@ -113,7 +114,43 @@
   function setupChartDefaults() {
     Chart.defaults.font.family = FONT;
     Chart.defaults.color = INK_SOFT;
+    Chart.defaults.borderColor = LINE;
     Chart.defaults.plugins.legend.labels.boxWidth = 12;
+  }
+
+  // Headline tile: label, big value, then any extra lines (strings or nodes).
+  function statTile(id, label, value, ...lines) {
+    const box = el(id);
+    const make = (cls, ...content) => {
+      const p = document.createElement("p");
+      p.className = cls;
+      p.append(...content);
+      return p;
+    };
+    box.append(make("stat-label", label), make("stat-value", value), ...lines.map((l) => (l instanceof Node ? l : make("stat-line", l))));
+  }
+
+  // Lightweight horizontal bars as an HTML list: label, track and count.
+  function barList(id, entries) {
+    const max = Math.max(...entries.map(([, n]) => n));
+    const ol = el(id);
+    entries.forEach(([label, n]) => {
+      const li = document.createElement("li");
+      const name = document.createElement("span");
+      name.className = "bar-name";
+      name.textContent = label;
+      const track = document.createElement("span");
+      track.className = "bar-track";
+      const fill = document.createElement("span");
+      fill.className = "bar-fill";
+      fill.style.width = `${(n / max) * 100}%`;
+      track.append(fill);
+      const count = document.createElement("span");
+      count.className = "bar-count";
+      count.textContent = fmt(n);
+      li.append(name, track, count);
+      ol.append(li);
+    });
   }
 
   /* ---------- Section 1: production health ---------- */
@@ -124,10 +161,29 @@
     const latest = qs[qs.length - 1];
     const fy = filmla.five_year;
 
+    const byQ = Object.fromEntries(qs.map((q) => [q.quarter, q.shoot_days]));
+    const prevYearQ = latest.quarter.replace(/^\d{4}/, (y) => String(+y - 1));
+    const yoy = (latest.shoot_days / byQ[prevYearQ] - 1) * 100;
+    const isLowest = qs.every((q) => q.shoot_days >= latest.shoot_days);
+
     // Lead with FilmLA's seasonally like-for-like comparison, not a Q1-to-Q3 drop.
-    const lead = document.createElement("strong");
-    lead.textContent = `LA filming is ${Math.abs(fy.published.pct_vs_avg)}% below its five-year average.`;
-    el("sum-production").append(lead, ` FilmLA, ${qLabel(fy.published.quarter)} (`, link(fy.published.source_url, "source"), ").");
+    const fySrc = document.createElement("p");
+    fySrc.className = "stat-line";
+    fySrc.append(`FilmLA, ${qLabel(fy.published.quarter)} (`, link(fy.published.source_url, "source"), ")");
+    statTile("stat-five-year", "Filming vs five-year average", pct(fy.published.pct_vs_avg), fySrc);
+    const delta = document.createElement("p");
+    delta.className = `stat-line delta ${yoy < 0 ? "down" : "up"}`;
+    delta.textContent = `${yoy < 0 ? "Down" : "Up"} ${Math.abs(yoy).toFixed(1)}% vs ${qLabel(prevYearQ)}`;
+    statTile(
+      "stat-latest",
+      `On-location shoot days, ${qLabel(latest.quarter)}`,
+      fmt(latest.shoot_days),
+      delta,
+      ...(isLowest ? [`Lowest of the ${qs.length} quarters shown`] : [])
+    );
+    el("verdict-production").textContent = isLowest
+      ? `On-location filming hit its lowest quarter of the ${qs.length} shown.`
+      : `On-location filming is ${Math.abs(yoy).toFixed(1)}% ${yoy < 0 ? "below" : "above"} a year earlier.`;
 
     const quarterIndex = Object.fromEntries(qs.map((q, i) => [q.quarter, i]));
     const events = (filmla.events || []).filter((e) => e.quarter in quarterIndex);
@@ -142,9 +198,12 @@
             label: "Shoot days",
             data: qs.map((q) => q.shoot_days),
             borderColor: ACCENT,
-            backgroundColor: ACCENT,
-            pointRadius: 3,
-            tension: 0.2,
+            backgroundColor: `${ACCENT}1f`,
+            fill: true,
+            pointBackgroundColor: ACCENT,
+            pointRadius: (ctx) => (ctx.dataIndex === qs.length - 1 ? 4 : 0),
+            pointHoverRadius: 5,
+            tension: 0.3,
           }],
         },
         options: {
@@ -157,15 +216,15 @@
               ticks: {
                 autoSkip: false,
                 maxRotation: 0,
-                // On narrow screens show only the year, at each Q1.
+                // Year only, at each Q1; the tooltip carries the quarter.
                 callback(value) {
                   const label = this.getLabelForValue(value);
-                  if (this.chart.width >= 600) return label;
                   return label.startsWith("Q1") ? label.slice(3) : "";
                 },
               },
+              grid: { display: false },
             },
-            y: { beginAtZero: true, ticks: { callback: (v) => fmt(v) } },
+            y: { beginAtZero: true, border: { display: false }, ticks: { maxTicksLimit: 5, callback: (v) => fmt(v) } },
           },
         },
         plugins: [eventMarks],
@@ -201,8 +260,8 @@
           layout: { padding: { top: 18 } },
           plugins: { barLabels: { datasetIndex: 1, labels: changes.map((c) => pct(c)) } },
           scales: {
-            x: { ticks: { autoSkip: false, maxRotation: 0, font: { size: 11 } } },
-            y: { beginAtZero: true },
+            x: { grid: { display: false }, ticks: { autoSkip: false, maxRotation: 0, font: { size: 11 } } },
+            y: { beginAtZero: true, border: { display: false }, ticks: { maxTicksLimit: 5 } },
           },
         },
         plugins: [barLabels],
@@ -211,21 +270,6 @@
         bd.categories.map((c, i) => `${c.category} ${fmt(c.shoot_days)} vs ${fmt(c.prior_year)} (${pct(changes[i])})`).join("; ") + "."
     );
 
-    el("five-year-title").textContent = `${qLabel(fy.published.quarter)} vs its five-year average`;
-    const big = document.createElement("div");
-    big.className = "big";
-    big.textContent = pct(fy.published.pct_vs_avg);
-    const bigLabel = document.createElement("p");
-    bigLabel.className = "big-label";
-    bigLabel.append(
-      "FilmLA's published figure (",
-      link(fy.published.source_url, "source"),
-      ")."
-    );
-    const foot = document.createElement("p");
-    foot.className = "note";
-    foot.append(`${qLabel(fy.computed.quarter)} is not yet published; the same method gives ${pct(fy.computed.pct_vs_avg)}. `, methodLink());
-    el("five-year").append(big, bigLabel, foot);
     const base = Object.entries(fy.computed.baseline_quarters).map(([q, n]) => `${qLabel(q)} ${fmt(n)}`).join(", ");
     methodNote(
       "Shoot days are FilmLA's count of on-location production days in the areas it serves; sound-stage work is not included. ",
@@ -237,7 +281,6 @@
     );
 
     const takeaways = [
-      "Permit speed and cost are among the few causes of this decline the City controls directly.",
       "The decline continued after the 2023 strikes and the 2025 tax-credit expansion; commercials, which do not qualify for the credit, fell most.",
       `Small "Other" shoots (stills, student films, documentaries, online content) are the largest category, so a low-impact permit path would reach the most shoots.`,
     ];
@@ -287,12 +330,6 @@
     if (!s) return null;
     return s.replace(/\w\S*/g, (w) => w[0].toUpperCase() + w.slice(1).toLowerCase());
   }
-
-  const horizontalBars = (labels, data, color) => ({
-    type: "bar",
-    data: { labels, datasets: [{ label: "Permits", data, backgroundColor: color }] },
-    options: { indexAxis: "y", plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } },
-  });
 
   function renderWeho(weho) {
     const snapYear = +weho.snapshot_date.slice(0, 4);
@@ -353,8 +390,9 @@
                   return this.chart.width >= 500 ? label : label.replace(/^20(\d\d).*$/, "'$1");
                 },
               },
+              grid: { display: false },
             },
-            y: { beginAtZero: true },
+            y: { beginAtZero: true, border: { display: false }, ticks: { maxTicksLimit: 5 } },
           },
         },
       },
@@ -380,11 +418,7 @@
     const groupEntries = Object.entries(groups).sort((a, b) => b[1] - a[1]);
     const topShare = ((groupEntries[0][1] / permits.size) * 100).toFixed(0);
     el("weho-cats-title").textContent = `${groupEntries[0][0]} accounts for ${topShare}% of permits`;
-    chart(
-      "chart-weho-cats",
-      horizontalBars(groupEntries.map(([g]) => g), groupEntries.map(([, n]) => n), ACCENT),
-      "Horizontal bar chart of permits by category: " + groupEntries.map(([g, n]) => `${g} ${n}`).join(", ") + "."
-    );
+    barList("weho-cats", groupEntries);
 
     const mapBox = el("weho-mapping");
     groupEntries.forEach(([g]) => {
@@ -414,11 +448,7 @@
     const labelFor = (key) => Object.entries(spellings[key]).sort((a, b) => b[1] - a[1])[0][0];
     const topStreets = Object.entries(streetCounts).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([k, n]) => [labelFor(k), n]);
     el("weho-streets-title").textContent = `${topStreets[0][0]} is the most-filmed street`;
-    chart(
-      "chart-weho-streets",
-      horizontalBars(topStreets.map(([s]) => s), topStreets.map(([, n]) => n), ACCENT),
-      "Horizontal bar chart of the ten most-filmed streets: " + topStreets.map(([s, n]) => `${s} ${n}`).join(", ") + "."
-    );
+    barList("weho-streets", topStreets);
   }
 
   /* ---------- Section 3: synthetic tracker ---------- */
@@ -494,7 +524,7 @@
             },
           },
           scales: {
-            x: { beginAtZero: true, suggestedMax: slowest.p90 + 1, title: { display: true, text: "Review days (synthetic)" } },
+            x: { beginAtZero: true, suggestedMax: slowest.p90 + 1, border: { display: false }, ticks: { maxTicksLimit: 6 }, title: { display: true, text: "Review days (synthetic)" } },
             y: { grid: { display: false } },
           },
         },
@@ -620,4 +650,18 @@
   });
   window.addEventListener("hashchange", () => revealHash(location.hash));
   revealHash(location.hash);
+
+  // Highlight the section-bar link for the section under the bar.
+  const barLinks = [...document.querySelectorAll(".section-bar a")];
+  const observer = new IntersectionObserver(
+    (entries) => entries.forEach((e) => {
+      if (!e.isIntersecting) return;
+      barLinks.forEach((a) => {
+        if (a.getAttribute("href") === `#${e.target.id}`) a.setAttribute("aria-current", "true");
+        else a.removeAttribute("aria-current");
+      });
+    }),
+    { rootMargin: "-20% 0px -70% 0px" }
+  );
+  barLinks.forEach((a) => observer.observe(document.querySelector(a.getAttribute("href"))));
 })();

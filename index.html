@@ -25,37 +25,43 @@
     </div>
   </header>
 
+  <nav class="section-bar" aria-label="Sections">
+    <div class="wrap">
+      <a href="#production">1 Production</a>
+      <a href="#journey">2 Permit journey</a>
+      <a href="#tracker">3 Tracker</a>
+      <a href="#ask">4 Data ask</a>
+      <a href="#build">5 Build plan</a>
+    </div>
+  </nav>
+
   <main class="wrap">
     <section class="summary" aria-labelledby="h-summary">
       <h2 id="h-summary" class="visually-hidden">Summary</h2>
-      <ol class="summary-points">
-        <li id="sum-production"></li>
-        <li>
-          <strong>No one can say publicly whether LA permitting is fast or slow.</strong>
-          Permits are processed in FilmLA's MyFilmLA system, and the City does not publish permit-level timing data.
-        </li>
-        <li>
-          <strong>This prototype shows the tracker a Film Office could run</strong>, and the
-          <a href="#ask">six fields of data it would need</a>.
-        </li>
-      </ol>
+      <div class="headline-stats" id="headline-stats">
+        <div class="stat" id="stat-five-year"></div>
+        <div class="stat" id="stat-latest"></div>
+        <div class="stat">
+          <p class="stat-label">LA permits with public timing data</p>
+          <p class="stat-value">0</p>
+          <p class="stat-line">Permits run through FilmLA's MyFilmLA system.</p>
+        </div>
+        <div class="stat">
+          <p class="stat-label">Fields a Film Office would need</p>
+          <p class="stat-value">6</p>
+          <p class="stat-line"><a href="#ask">See the data ask</a></p>
+        </div>
+      </div>
       <p class="context">
         Mayor Nithya Raman has pledged a dedicated city Film Office and faster, more predictable permitting
         (<a href="https://www.thewrap.com/industry-news/public-policy-legal/nithya-raman-los-angeles-film-production-decline/">TheWrap</a>).
       </p>
-      <nav class="toc" aria-label="Sections">
-        <a href="#production">1. Production health</a>
-        <a href="#journey">2. The permit journey</a>
-        <a href="#tracker">3. Turnaround tracker</a>
-        <a href="#ask">4. The data ask</a>
-        <a href="#build">5. How I'd build it</a>
-      </nav>
     </section>
 
     <!-- Section 1 -->
     <section id="production" aria-labelledby="h-production">
       <h2 id="h-production"><span class="num">1</span> Production health</h2>
-      <p class="lede">On-location shoot days per quarter in the areas FilmLA serves, from FilmLA Research releases. Sound-stage work is not counted.</p>
+      <p class="verdict" id="verdict-production"></p>
 
       <ul class="takeaways" id="takeaways"></ul>
 
@@ -65,29 +71,25 @@
         <p class="source" id="event-sources"></p>
       </figure>
 
-      <div class="grid-2 wide-left">
-        <figure class="card">
-          <figcaption id="breakdown-title">Shoot days by category</figcaption>
-          <div class="chart-box"><canvas id="chart-breakdown" role="img"></canvas></div>
-          <p class="source" id="breakdown-source"></p>
-        </figure>
-        <div class="card stat-card">
-          <h3 id="five-year-title">Against the five-year average</h3>
-          <div id="five-year"></div>
-        </div>
-      </div>
+      <figure class="card">
+        <figcaption id="breakdown-title">Shoot days by category</figcaption>
+        <div class="chart-box"><canvas id="chart-breakdown" role="img"></canvas></div>
+        <p class="source" id="breakdown-source"></p>
+      </figure>
 
       <details class="sources">
         <summary>Source for each quarter</summary>
         <ol id="quarter-sources"></ol>
       </details>
+      <p class="next-strip">Permit speed and cost are among the few causes the City controls. <a class="next-btn" href="#journey">Next: The permit journey</a></p>
     </section>
 
     <!-- Section 2 -->
     <section id="journey" aria-labelledby="h-journey">
       <h2 id="h-journey"><span class="num">2</span> The permit journey</h2>
+      <p class="verdict">Five deadlines before the first shoot day, and no public clock on any of them.</p>
       <p class="lede">
-        How a City of Los Angeles location permit moves today, based on FilmLA's
+        Steps follow FilmLA's
         <a href="https://filmla.com/get-a-film-permit/">Get a Film Permit</a> guide and its
         <a href="https://info.filmla.com/area-requirements/area-requirements-city-of-los-angeles">City of Los Angeles area requirements</a>.
         Items tagged <span class="tag tbc">to confirm</span> are typical but not published.
@@ -203,11 +205,13 @@
         </div>
       </div>
       </details>
+      <p class="next-strip">No one publishes how long each of these steps takes. <a class="next-btn" href="#tracker">Next: Turnaround tracker</a></p>
     </section>
 
     <!-- Section 3 -->
     <section id="tracker" aria-labelledby="h-tracker">
       <h2 id="h-tracker"><span class="num">3</span> Turnaround tracker</h2>
+      <p class="verdict">What a Film Office could see each morning if every permit carried timestamps.</p>
 
       <div class="synthetic-zone">
         <p class="banner" role="note">
@@ -261,12 +265,13 @@
           <button type="button" class="show-all" id="show-all" hidden></button>
         </div>
       </div>
+      <p class="next-strip">Every figure in this tracker needs six fields per permit. <a class="next-btn" href="#ask">Next: The data ask</a></p>
     </section>
 
     <!-- Section 4 -->
     <section id="ask" aria-labelledby="h-ask">
       <h2 id="h-ask"><span class="num">4</span> The data ask</h2>
-      <p class="lede">The tracker above needs six fields per permit, and uses all six.</p>
+      <p class="verdict">Six fields per permit would power every number in the tracker.</p>
       <table class="ask-table">
         <thead>
           <tr><th scope="col">Field</th><th scope="col">Why</th><th scope="col">Used here for</th></tr>
@@ -300,11 +305,11 @@
         <div class="grid-2">
           <figure class="card">
             <figcaption id="weho-cats-title">Permits by category, all years</figcaption>
-            <div class="chart-box"><canvas id="chart-weho-cats" role="img"></canvas></div>
+            <ol class="bar-list" id="weho-cats"></ol>
           </figure>
           <figure class="card">
             <figcaption id="weho-streets-title">Most-filmed streets</figcaption>
-            <div class="chart-box"><canvas id="chart-weho-streets" role="img"></canvas></div>
+            <ol class="bar-list" id="weho-streets"></ol>
           </figure>
         </div>
         <h4>How the raw categories were grouped</h4>
@@ -317,19 +322,20 @@
         <summary>Method notes</summary>
         <ul id="method-notes"></ul>
       </details>
+      <p class="next-strip">First step: agree these six fields with FilmLA and the departments. <a class="next-btn" href="#build">Next: How I'd build it</a></p>
     </section>
 
     <!-- Section 5 -->
     <section id="build" aria-labelledby="h-build">
       <h2 id="h-build"><span class="num">5</span> How I'd build this for real</h2>
-      <p class="lede">A six-month plan, from prototype to a working tracker.</p>
+      <p class="verdict">Six months from prototype to a tracker running on real data.</p>
       <ol class="phases">
         <li><span class="phase-when">Months 1–2</span> <span>Map how permitting works today with the Film Office, FilmLA and each department, and agree target timelines.</span></li>
         <li><span class="phase-when">Months 2–3</span> <span>Find where permits stall and where department requirements contradict each other.</span></li>
         <li><span class="phase-when">Months 3–5</span> <span>Stand up the tracker on real timestamps, so overdue permits are visible while there is still time to act.</span></li>
         <li><span class="phase-when">Month 6</span> <span>Publish whether turnaround is improving, and apply the same method to business licensing and procurement.</span></li>
       </ol>
-      <p class="cta">If this is useful, I would welcome 20 minutes to walk through it: <a href="mailto:adi@asiyer.xyz">adi@asiyer.xyz</a></p>
+      <p class="next-strip">If this is useful, I would welcome 20 minutes to walk through it. <a class="next-btn" href="mailto:adi@asiyer.xyz">Email me</a></p>
     </section>
   </main>
 
