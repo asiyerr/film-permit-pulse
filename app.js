@@ -4,22 +4,29 @@
 
   const DATA = window.PULSE_DATA;
   const css = getComputedStyle(document.documentElement);
-  const ACCENT = css.getPropertyValue("--accent").trim();
-  const GREY = css.getPropertyValue("--grey-series").trim();
-  const WARN = css.getPropertyValue("--warn").trim();
-  const INK_SOFT = css.getPropertyValue("--ink-soft").trim();
+  const token = (name) => css.getPropertyValue(name).trim();
+  const ACCENT = token("--accent");
+  const GREY = token("--grey-series");
+  const BAD = token("--bad");
+  const INK = token("--ink");
+  const INK_SOFT = token("--ink-soft");
+  const FONT = token("--font");
   const DAY_MS = 86400000;
+  const TABLE_LIMIT = 10;
 
   const fmt = (n) => n.toLocaleString("en-US");
-  const pct = (n, digits = 1) => `${n > 0 ? "+" : ""}${n.toFixed(digits)}%`;
+  const pct = (n, digits = 1) => `${n > 0 ? "+" : n < 0 ? "−" : ""}${Math.abs(n).toFixed(digits)}%`;
   const qLabel = (q) => q.replace(/^(\d{4})-(Q\d)$/, "$2 $1");
   const parseDate = (s) => new Date(s + "T00:00:00Z");
   const daysBetween = (a, b) => Math.round((parseDate(b) - parseDate(a)) / DAY_MS);
+  const sorted = (xs) => [...xs].sort((a, b) => a - b);
   const median = (xs) => {
-    const s = [...xs].sort((a, b) => a - b);
+    const s = sorted(xs);
     const m = Math.floor(s.length / 2);
     return s.length % 2 ? s[m] : (s[m - 1] + s[m]) / 2;
   };
+  // Nearest-rank quantile: the value that a share q of observations do not exceed.
+  const quantile = (xs, q) => sorted(xs)[Math.max(0, Math.ceil(q * xs.length) - 1)];
   const el = (id) => document.getElementById(id);
   const link = (url, text) => {
     const a = document.createElement("a");
@@ -28,19 +35,58 @@
     return a;
   };
 
-  function describe(canvas, text) {
-    canvas.setAttribute("aria-label", text);
-  }
+  /* ---------- Chart helpers ---------- */
+
+  // Dashed vertical lines with labels: options.plugins.eventMarks = { marks: [{ index, label }] }
+  const eventMarks = {
+    id: "eventMarks",
+    afterDatasetsDraw(chart, _args, opts) {
+      const { ctx, chartArea, scales } = chart;
+      // Each label gets its own row so neighbours never overlap on narrow screens.
+      (opts.marks || []).forEach((m, row) => {
+        const x = scales.x.getPixelForValue(m.index);
+        const rightHalf = x > chartArea.left + chartArea.width * 0.6;
+        ctx.save();
+        ctx.strokeStyle = INK_SOFT;
+        ctx.setLineDash([4, 4]);
+        ctx.beginPath();
+        ctx.moveTo(x, chartArea.top);
+        ctx.lineTo(x, chartArea.bottom);
+        ctx.stroke();
+        ctx.fillStyle = INK;
+        ctx.font = `600 12px ${FONT}`;
+        ctx.textAlign = rightHalf ? "right" : "left";
+        ctx.fillText(m.label, x + (rightHalf ? -6 : 6), chartArea.top + 12 + row * 16);
+        ctx.restore();
+      });
+    },
+  };
+
+  // Text above each bar of one dataset: options.plugins.barLabels = { datasetIndex, labels: [...] }
+  const barLabels = {
+    id: "barLabels",
+    afterDatasetsDraw(chart, _args, opts) {
+      if (!opts.labels) return;
+      const { ctx } = chart;
+      const meta = chart.getDatasetMeta(opts.datasetIndex);
+      ctx.save();
+      ctx.font = `600 12px ${FONT}`;
+      ctx.textAlign = "center";
+      ctx.fillStyle = INK;
+      meta.data.forEach((bar, i) => ctx.fillText(opts.labels[i], bar.x, bar.y - 6));
+      ctx.restore();
+    },
+  };
 
   function chart(id, config, label) {
     const canvas = el(id);
-    describe(canvas, label);
+    canvas.setAttribute("aria-label", label);
     config.options = Object.assign({ responsive: true, maintainAspectRatio: false }, config.options);
     return new Chart(canvas, config);
   }
 
   function setupChartDefaults() {
-    Chart.defaults.font.family = css.getPropertyValue("--font").trim();
+    Chart.defaults.font.family = FONT;
     Chart.defaults.color = INK_SOFT;
     Chart.defaults.plugins.legend.labels.boxWidth = 12;
   }
@@ -51,13 +97,17 @@
     const qs = filmla.quarters;
     const first = qs[0];
     const latest = qs[qs.length - 1];
-    const dropFromFirst = (latest.shoot_days / first.shoot_days - 1) * 100;
+    const dropFromFirst = Math.abs((latest.shoot_days / first.shoot_days - 1) * 100).toFixed(0);
 
-    el("intro-latest").textContent = fmt(latest.shoot_days);
-    el("intro-latest-q").textContent = qLabel(latest.quarter);
-    el("intro-drop").textContent = `${Math.abs(dropFromFirst).toFixed(0)}%`;
-    el("intro-first-q").textContent = qLabel(first.quarter);
+    el("sum-drop").textContent = `${dropFromFirst}% since ${qLabel(first.quarter)}`;
+    el("sum-latest").textContent = fmt(latest.shoot_days);
+    el("sum-latest-q").textContent = qLabel(latest.quarter);
+    el("sum-first").textContent = fmt(first.shoot_days);
+    el("sum-first-q").textContent = qLabel(first.quarter);
 
+    const quarterIndex = Object.fromEntries(qs.map((q, i) => [q.quarter, i]));
+    const events = (filmla.events || []).filter((e) => e.quarter in quarterIndex);
+    el("quarterly-title").textContent = `Shoot days down ${dropFromFirst}% since ${qLabel(first.quarter)}`;
     chart(
       "chart-quarterly",
       {
@@ -74,15 +124,46 @@
           }],
         },
         options: {
-          plugins: { legend: { display: false } },
-          scales: { y: { beginAtZero: true, ticks: { callback: (v) => fmt(v) } } },
+          plugins: {
+            legend: { display: false },
+            eventMarks: { marks: events.map((e) => ({ index: quarterIndex[e.quarter], label: e.label })) },
+          },
+          scales: {
+            x: {
+              ticks: {
+                autoSkip: false,
+                maxRotation: 0,
+                // On narrow screens show only the year, at each Q1.
+                callback(value) {
+                  const label = this.getLabelForValue(value);
+                  if (this.chart.width >= 600) return label;
+                  return label.startsWith("Q1") ? label.slice(3) : "";
+                },
+              },
+            },
+            y: { beginAtZero: true, ticks: { callback: (v) => fmt(v) } },
+          },
         },
+        plugins: [eventMarks],
       },
-      `Line chart of quarterly shoot days from ${qLabel(first.quarter)} (${fmt(first.shoot_days)}) to ${qLabel(latest.quarter)} (${fmt(latest.shoot_days)}).`
+      `Line chart of quarterly shoot days from ${qLabel(first.quarter)} (${fmt(first.shoot_days)}) to ${qLabel(latest.quarter)} (${fmt(latest.shoot_days)}). ` +
+        events.map((e) => `${e.label} marked at ${qLabel(e.quarter)}.`).join(" ")
     );
+    const evSrc = el("event-sources");
+    if (events.length) {
+      evSrc.append("Marked events: ");
+      events.forEach((e, i) => evSrc.append(`${i ? "; " : ""}${e.label} (`, link(e.source_url, "source"), ")"));
+      evSrc.append(".");
+    }
 
     const bd = filmla.latest_breakdown;
-    el("breakdown-title").textContent = `Shoot days by category, ${qLabel(bd.quarter)} vs ${qLabel(bd.compare_quarter)}`;
+    const changes = bd.categories.map((c) => (c.shoot_days / c.prior_year - 1) * 100);
+    const growers = bd.categories.filter((_, i) => changes[i] > 0);
+    const plural = { Feature: "features", Television: "television", Commercials: "commercials", Other: "other shoots" };
+    el("breakdown-title").textContent =
+      growers.length === 1
+        ? `Only ${plural[growers[0].category] || growers[0].category} grew, ${qLabel(bd.compare_quarter)} to ${qLabel(bd.quarter)}`
+        : `Shoot days by category, ${qLabel(bd.quarter)} vs ${qLabel(bd.compare_quarter)}`;
     el("breakdown-source").append("Source: ", link(bd.source_url, bd.source_title));
     chart(
       "chart-breakdown",
@@ -95,37 +176,39 @@
             { label: qLabel(bd.quarter), data: bd.categories.map((c) => c.shoot_days), backgroundColor: ACCENT },
           ],
         },
-        options: { scales: { y: { beginAtZero: true } } },
+        options: {
+          layout: { padding: { top: 18 } },
+          plugins: { barLabels: { datasetIndex: 1, labels: changes.map((c) => pct(c)) } },
+          scales: {
+            x: { ticks: { autoSkip: false, maxRotation: 0, font: { size: 11 } } },
+            y: { beginAtZero: true },
+          },
+        },
+        plugins: [barLabels],
       },
       "Bar chart by category: " +
-        bd.categories.map((c) => `${c.category} ${fmt(c.shoot_days)} vs ${fmt(c.prior_year)}`).join("; ") + "."
+        bd.categories.map((c, i) => `${c.category} ${fmt(c.shoot_days)} vs ${fmt(c.prior_year)} (${pct(changes[i])})`).join("; ") + "."
     );
 
     const fy = filmla.five_year;
-    const box = el("five-year");
-    box.innerHTML = "";
-    const addStat = (value, label, sourceUrl, sourceText) => {
-      const v = document.createElement("div");
-      v.className = "big";
-      v.textContent = pct(value);
-      const l = document.createElement("p");
-      l.className = "big-label";
-      l.append(label, " ");
-      if (sourceUrl) l.append("(", link(sourceUrl, sourceText), ")");
-      box.append(v, l);
-    };
-    addStat(
-      fy.computed.pct_vs_avg,
-      `${qLabel(fy.computed.quarter)} vs the average of the same quarter in 2021–2025 (${fmt(Math.round(fy.computed.baseline_avg))} shoot days). Computed here with FilmLA's method, not published by FilmLA.`,
-      fy.computed.source_url,
-      "2021–2022 values"
+    const big = document.createElement("div");
+    big.className = "big";
+    big.textContent = pct(fy.published.pct_vs_avg);
+    const bigLabel = document.createElement("p");
+    bigLabel.className = "big-label";
+    bigLabel.append(
+      `${qLabel(fy.published.quarter)} shoot days against the average of the same quarter over the previous five years, as published by FilmLA (`,
+      link(fy.published.source_url, "source"),
+      ")."
     );
-    addStat(
-      fy.published.pct_vs_avg,
-      `${qLabel(fy.published.quarter)} vs its five-year average, as published by FilmLA.`,
-      fy.published.source_url,
-      "source"
+    const foot = document.createElement("p");
+    foot.className = "note";
+    foot.append(
+      `FilmLA has not published this figure for ${qLabel(fy.computed.quarter)}. The same method gives ${pct(fy.computed.pct_vs_avg)}, computed here (`,
+      link(fy.computed.source_url, "2021–2022 values"),
+      ")."
     );
+    el("five-year").append(big, bigLabel, foot);
 
     const byQ = Object.fromEntries(qs.map((q) => [q.quarter, q.shoot_days]));
     const prevYearQ = latest.quarter.replace(/^\d{4}/, (y) => String(+y - 1));
@@ -135,8 +218,8 @@
     const otherShare = (other.shoot_days / latest.shoot_days) * 100;
 
     const takeaways = [
-      `${qLabel(latest.quarter)} logged ${fmt(latest.shoot_days)} shoot days, ${minQ === latest ? "the lowest of the quarters shown" : `against a low of ${fmt(minQ.shoot_days)} in ${qLabel(minQ.quarter)}`}. That is ${Math.abs(dropFromFirst).toFixed(0)}% below ${qLabel(first.quarter)} and ${Math.abs(yoy).toFixed(1)}% below ${qLabel(prevYearQ)}.`,
-      `Features were the only category to grow year over year in ${qLabel(bd.quarter)}. Commercials fell the most, and commercials do not qualify for the state tax credit.`,
+      `${qLabel(latest.quarter)} logged ${fmt(latest.shoot_days)} shoot days, ${minQ === latest ? "the lowest of the quarters shown" : `against a low of ${fmt(minQ.shoot_days)} in ${qLabel(minQ.quarter)}`}. That is ${dropFromFirst}% below ${qLabel(first.quarter)} and ${Math.abs(yoy).toFixed(1)}% below ${qLabel(prevYearQ)}.`,
+      `The decline continued after the 2023 strikes ended and after the state tax credit was expanded. Features were the only category to grow year over year in ${qLabel(bd.quarter)}, and commercials, which do not qualify for the credit, fell the most.`,
       `Small shoots in FilmLA's "Other" category (stills, student films, documentaries, online content) made up ${otherShare.toFixed(0)}% of shoot days. A faster, cheaper path for low-impact permits would reach a large share of permitted activity.`,
     ];
     const ul = el("takeaways");
@@ -186,13 +269,18 @@
     return s.replace(/\w\S*/g, (w) => w[0].toUpperCase() + w.slice(1).toLowerCase());
   }
 
+  const horizontalBars = (labels, data, color) => ({
+    type: "bar",
+    data: { labels, datasets: [{ label: "Permits", data, backgroundColor: color }] },
+    options: { indexAxis: "y", plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } },
+  });
+
   function renderWeho(weho) {
     const snapYear = +weho.snapshot_date.slice(0, 4);
-    const meta = el("weho-meta");
-    meta.append(
+    el("weho-meta").append(
       ` Snapshot of ${fmt(weho.row_count)} rows taken ${weho.snapshot_date} from `,
       link(weho.source_url, "WeHo Filming Activity, data.weho.org"),
-      ` (${weho.license}).`
+      " (CC0 1.0, public domain)."
     );
 
     // One record per permit: earliest date, first category and every address listed.
@@ -209,33 +297,53 @@
 
     const years = {};
     let excluded = 0;
-    for (const y of Array.from({ length: snapYear - 2017 + 1 }, (_, i) => 2017 + i)) years[y] = 0;
+    for (let y = 2017; y <= snapYear; y++) years[y] = 0;
     permits.forEach((p) => {
       const y = p.date ? +p.date.slice(0, 4) : null;
       if (y in years) years[y] += 1;
       else excluded += 1;
     });
-    const yearLabels = Object.keys(years).map((y) => (+y === snapYear ? `${y} (to date)` : y));
+    const fullYears = Object.keys(years).filter((y) => +y < snapYear);
+    const peak = fullYears.reduce((a, b) => (years[b] > years[a] ? b : a));
+    const lastFull = fullYears[fullYears.length - 1];
+    const fromPeak = Math.abs((years[lastFull] / years[peak] - 1) * 100).toFixed(0);
+    el("weho-years-title").textContent = `West Hollywood film permits peaked in ${peak}; ${lastFull} was ${fromPeak}% lower`;
     chart(
       "chart-weho-years",
       {
         type: "bar",
         data: {
-          labels: yearLabels,
+          labels: Object.keys(years).map((y) => (+y === snapYear ? `${y} YTD` : y)),
           datasets: [{
             label: "Permits",
             data: Object.values(years),
             backgroundColor: Object.keys(years).map((y) => (+y === snapYear ? GREY : ACCENT)),
           }],
         },
-        options: { plugins: { legend: { display: false } }, scales: { y: { beginAtZero: true } } },
+        options: {
+          plugins: { legend: { display: false } },
+          scales: {
+            x: {
+              ticks: {
+                autoSkip: false,
+                maxRotation: 0,
+                font: { size: 11 },
+                // Narrow screens: '17 … '26 (the grey bar marks the year to date).
+                callback(value) {
+                  const label = this.getLabelForValue(value);
+                  return this.chart.width >= 500 ? label : label.replace(/^20(\d\d).*$/, "'$1");
+                },
+              },
+            },
+            y: { beginAtZero: true },
+          },
+        },
       },
-      "Bar chart of West Hollywood permits per year: " +
-        Object.entries(years).map(([y, n]) => `${y} ${n}`).join(", ") + "."
+      "Bar chart of West Hollywood permits per year: " + Object.entries(years).map(([y, n]) => `${y} ${n}`).join(", ") + "."
     );
     el("weho-years-note").textContent =
       `Counts distinct permit numbers (${fmt(permits.size)} in total), dated by each permit's earliest listed date. ` +
-      `${excluded} permits with no date, or a date outside 2017–${snapYear}, are left out. ` +
+      `${snapYear} is year to date. ${excluded} permits with no date, or a date outside 2017–${snapYear}, are left out. ` +
       `The dataset does not say whether this date is the filming date or the issue date. 2020 reflects the COVID-19 production shutdown.`;
 
     const groups = {};
@@ -248,16 +356,11 @@
       mapping[g][raw] = (mapping[g][raw] || 0) + 1;
     });
     const groupEntries = Object.entries(groups).sort((a, b) => b[1] - a[1]);
+    const topShare = ((groupEntries[0][1] / permits.size) * 100).toFixed(0);
+    el("weho-cats-title").textContent = `${groupEntries[0][0]} accounts for ${topShare}% of permits`;
     chart(
       "chart-weho-cats",
-      {
-        type: "bar",
-        data: {
-          labels: groupEntries.map(([g]) => g),
-          datasets: [{ label: "Permits", data: groupEntries.map(([, n]) => n), backgroundColor: ACCENT }],
-        },
-        options: { indexAxis: "y", plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } },
-      },
+      horizontalBars(groupEntries.map(([g]) => g), groupEntries.map(([, n]) => n), ACCENT),
       "Horizontal bar chart of permits by category: " + groupEntries.map(([g, n]) => `${g} ${n}`).join(", ") + "."
     );
 
@@ -288,16 +391,10 @@
     });
     const labelFor = (key) => Object.entries(spellings[key]).sort((a, b) => b[1] - a[1])[0][0];
     const topStreets = Object.entries(streetCounts).sort((a, b) => b[1] - a[1]).slice(0, 10).map(([k, n]) => [labelFor(k), n]);
+    el("weho-streets-title").textContent = `${topStreets[0][0]} is the most-filmed street`;
     chart(
       "chart-weho-streets",
-      {
-        type: "bar",
-        data: {
-          labels: topStreets.map(([s]) => s),
-          datasets: [{ label: "Permits", data: topStreets.map(([, n]) => n), backgroundColor: ACCENT }],
-        },
-        options: { indexAxis: "y", plugins: { legend: { display: false } }, scales: { x: { beginAtZero: true } } },
-      },
+      horizontalBars(topStreets.map(([s]) => s), topStreets.map(([, n]) => n), ACCENT),
       "Horizontal bar chart of the ten most-filmed streets: " + topStreets.map(([s, n]) => `${s} ${n}`).join(", ") + "."
     );
   }
@@ -311,21 +408,21 @@
 
     const issued = syn.permits.filter((p) => p.issued);
     const issueDays = issued.map((p) => daysBetween(p.submitted, p.issued));
-    const withinTarget = issued.filter((p) => daysBetween(p.submitted, p.issued) <= p.target_days).length;
+    const withinTarget = issued.filter((p, i) => issueDays[i] <= p.target_days).length;
     const open = syn.permits.filter((p) => !p.issued);
     const overdue = open.filter((p) => p.status === "overdue");
 
     const kpis = [
-      [`${median(issueDays)} days`, "Median days from submission to issue (synthetic)", false],
-      [`${Math.round((withinTarget / issued.length) * 100)}%`, "Issued within target (synthetic)", false],
-      [fmt(overdue.length), `Open permits currently overdue, of ${open.length} open (synthetic)`, overdue.length > 0],
+      [`${median(issueDays)} days`, "Median time from submission to issue", false],
+      [`${Math.round((withinTarget / issued.length) * 100)}%`, "Issued within their target time", false],
+      [`${overdue.length} of ${open.length}`, "Open permits currently past their target", overdue.length > 0],
     ];
     const kBox = el("kpis");
-    kpis.forEach(([value, label, warn]) => {
+    kpis.forEach(([value, label, bad]) => {
       const div = document.createElement("div");
       div.className = "kpi";
       const v = document.createElement("div");
-      v.className = "value" + (warn ? " warn" : "");
+      v.className = "value" + (bad ? " bad" : "");
       v.textContent = value;
       const l = document.createElement("div");
       l.className = "label";
@@ -338,31 +435,47 @@
     syn.permits.forEach((p) => p.departments.forEach((d) => {
       if (d.start && d.end) (byDept[d.dept] = byDept[d.dept] || []).push(daysBetween(d.start, d.end));
     }));
-    const deptEntries = Object.entries(byDept).map(([d, xs]) => [d, median(xs), xs.length]).sort((a, b) => b[1] - a[1]);
-    const slowest = deptEntries[0][1];
+    const depts = Object.entries(byDept)
+      .map(([dept, xs]) => ({ dept, median: median(xs), p90: quantile(xs, 0.9), n: xs.length }))
+      .sort((a, b) => b.p90 - a.p90 || b.median - a.median);
+    const slowest = depts[0];
+    el("depts-title").textContent = `${slowest.dept} is the slowest sign-off: 1 in 10 reviews takes ${slowest.p90}+ days`;
     chart(
       "chart-depts",
       {
         type: "bar",
         data: {
-          labels: deptEntries.map(([d]) => d),
-          datasets: [{
-            label: "Median days (synthetic)",
-            data: deptEntries.map(([, m]) => m),
-            backgroundColor: deptEntries.map(([, m]) => (m === slowest ? WARN : ACCENT)),
-          }],
+          labels: depts.map((d) => d.dept),
+          datasets: [
+            { label: "Median (typical)", data: depts.map((d) => d.median), backgroundColor: GREY },
+            {
+              label: "90th percentile (slow cases)",
+              data: depts.map((d) => d.p90),
+              backgroundColor: depts.map((d) => (d === slowest ? BAD : ACCENT)),
+            },
+          ],
         },
         options: {
           indexAxis: "y",
           plugins: {
-            legend: { display: false },
-            tooltip: { callbacks: { afterLabel: (ctx) => `${deptEntries[ctx.dataIndex][2]} completed reviews` } },
+            legend: {
+              position: "bottom",
+              // Per-bar colors would make the legend swatch take the slowest bar's color.
+              labels: {
+                generateLabels(c) {
+                  const items = Chart.defaults.plugins.legend.labels.generateLabels(c);
+                  items[1].fillStyle = items[1].strokeStyle = ACCENT;
+                  return items;
+                },
+              },
+            },
+            tooltip: { callbacks: { afterLabel: (ctx) => `${depts[ctx.dataIndex].n} completed reviews` } },
           },
-          scales: { x: { beginAtZero: true, title: { display: true, text: "Median review days (synthetic)" } } },
+          scales: { x: { beginAtZero: true, title: { display: true, text: "Review days (synthetic)" } } },
         },
       },
-      "Synthetic data. Horizontal bar chart of median review days by department: " +
-        deptEntries.map(([d, m]) => `${d} ${m}`).join(", ") + "."
+      "Synthetic data. Horizontal bar chart of review days by department, median and 90th percentile: " +
+        depts.map((d) => `${d.dept} median ${d.median}, 90th percentile ${d.p90}`).join("; ") + "."
     );
 
     renderTable(open, asOf);
@@ -378,33 +491,47 @@
     const tbody = table.querySelector("tbody");
     const catSel = el("filter-category");
     const statusSel = el("filter-status");
+    const showAllBtn = el("show-all");
     [...new Set(rows.map((r) => r.category))].sort().forEach((c) => catSel.add(new Option(c, c)));
 
     let sortKey = "age";
     let sortDir = -1;
+    let showAll = false;
+
+    function cell(tr, content, cls) {
+      const td = document.createElement("td");
+      if (cls) td.className = cls;
+      td.append(...content);
+      tr.append(td);
+    }
 
     function draw() {
-      const shown = rows
+      const matching = rows
         .filter((r) => (!catSel.value || r.category === catSel.value) && (!statusSel.value || r.status === statusSel.value))
         .sort((a, b) => (a[sortKey] > b[sortKey] ? 1 : a[sortKey] < b[sortKey] ? -1 : 0) * sortDir);
+      const shown = showAll ? matching : matching.slice(0, TABLE_LIMIT);
       tbody.innerHTML = "";
       shown.forEach((r) => {
         const tr = document.createElement("tr");
-        if (r.status === "overdue") tr.className = "overdue";
-        const cells = [
-          [r.permit_id], [r.category], [r.submitted],
-          [r.age, "numeric"], [r.target_days, "numeric"], [r.waiting, "wrap-cell"],
-          [r.status === "overdue" ? "Overdue" : "In review", "status " + r.status],
-        ];
-        cells.forEach(([text, cls]) => {
-          const td = document.createElement("td");
-          td.textContent = text;
-          if (cls) td.className = cls;
-          tr.append(td);
-        });
+        const age = [String(r.age)];
+        if (r.status === "overdue") {
+          tr.className = "overdue";
+          const late = document.createElement("span");
+          late.className = "late";
+          late.textContent = `Overdue by ${r.age - r.target_days} days`;
+          age.push(late);
+        }
+        cell(tr, [r.permit_id]);
+        cell(tr, [r.category]);
+        cell(tr, [r.submitted]);
+        cell(tr, age);
+        cell(tr, [String(r.target_days)], "numeric");
+        cell(tr, [r.waiting], "wrap-cell");
         tbody.append(tr);
       });
-      el("table-count").textContent = `${shown.length} of ${rows.length} open permits`;
+      el("table-count").textContent = `Showing ${shown.length} of ${matching.length} matching open permits`;
+      showAllBtn.hidden = matching.length <= TABLE_LIMIT;
+      showAllBtn.textContent = showAll ? `Show the top ${TABLE_LIMIT}` : `Show all ${matching.length}`;
       table.querySelectorAll("th").forEach((th) => {
         th.setAttribute("aria-sort", th.dataset.key === sortKey ? (sortDir === 1 ? "ascending" : "descending") : "none");
       });
@@ -420,6 +547,10 @@
     });
     catSel.addEventListener("change", draw);
     statusSel.addEventListener("change", draw);
+    showAllBtn.addEventListener("click", () => {
+      showAll = !showAll;
+      draw();
+    });
     draw();
   }
 
