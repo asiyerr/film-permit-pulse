@@ -304,9 +304,10 @@ tr.overdue td:first-child { box-shadow: inset 3px 0 0 var(--bad); }
   cursor: pointer;
 }
 
-.ask-table { margin: 0.75rem 0 1rem; font-size: 0.95rem; }
-.ask-table th, .ask-table td { white-space: normal; vertical-align: top; padding: 0.55rem 0.6rem; }
-.ask-table thead th { font-size: 0.85rem; color: var(--ink-soft); }
+.ask-table { margin: 0.75rem 0 1rem; font-size: 0.95rem; border-collapse: separate; border-spacing: 0; border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.ask-table th, .ask-table td { white-space: normal; vertical-align: top; padding: 0.65rem 0.9rem; }
+.ask-table thead th { font-size: 0.85rem; color: var(--ink-soft); background: var(--bg-soft); }
+.ask-table tbody tr:last-child > * { border-bottom: 0; }
 .ask-table tbody th { font-weight: 700; color: var(--ink); width: 34%; }
 .ask-table td:last-child { color: var(--accent); font-weight: 600; }
 /* Phones: each field becomes a labeled block. */
@@ -317,7 +318,8 @@ tr.overdue td:first-child { box-shadow: inset 3px 0 0 var(--bad); }
   #open-table th, #open-table td { white-space: normal; padding: 0.45rem 0.35rem; }
   #open-table td:first-child { white-space: nowrap; }
   .ask-table thead { display: none; }
-  .ask-table tr { display: block; padding: 0.6rem 0; border-bottom: 1px solid var(--line); }
+  .ask-table tr { display: block; padding: 0.6rem 0.9rem; border-bottom: 1px solid var(--line); }
+  .ask-table tbody tr:last-child { border-bottom: 0; }
   .ask-table tbody th, .ask-table td { display: block; width: auto; border: 0; padding: 0.1rem 0; }
   .ask-table td::before { content: attr(data-label) ": "; font-weight: 600; color: var(--ink-soft); }
 }
