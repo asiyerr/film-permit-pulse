@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Film Permit Pulse: a prototype for faster, more predictable film permitting in Los Angeles</title>
+  <meta name="description" content="Independent prototype showing what a Los Angeles Film Office could track to make film permitting faster and more predictable.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="masthead">
+    <div class="wrap">
+      <p class="eyebrow">Independent prototype</p>
+      <h1>Film Permit Pulse</h1>
+      <p class="subtitle">A prototype for faster, more predictable film permitting in Los Angeles</p>
+      <p class="byline">By Aditya Iyer · December 2026</p>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section class="intro" aria-label="Introduction">
+      <p>
+        On-location filming in Greater Los Angeles has fallen sharply: FilmLA counted
+        <strong id="intro-latest">–</strong> shoot days in <span id="intro-latest-q">–</span>, down
+        <strong id="intro-drop">–</strong> from <span id="intro-first-q">–</span>
+        (<a href="#production">sources below</a>).
+        Mayor Nithya Raman has pledged a dedicated city Film Office and faster, more predictable permitting
+        (<a href="https://www.thewrap.com/industry-news/public-policy-legal/nithya-raman-los-angeles-film-production-decline/">TheWrap</a>).
+      </p>
+      <p>
+        The City of Los Angeles does not publish current permit-level film data, because permits are processed in
+        FilmLA's own MyFilmLA system. This page shows what a Film Office could track.
+      </p>
+      <nav class="toc" aria-label="Sections">
+        <a href="#production">1. Production health</a>
+        <a href="#journey">2. The permit journey</a>
+        <a href="#tracker">3. Turnaround tracker</a>
+      </nav>
+    </section>
+
+    <!-- Section 1 -->
+    <section id="production" aria-labelledby="h-production">
+      <h2 id="h-production"><span class="num">1</span> Production health</h2>
+      <p class="lede">Quarterly on-location shoot days in the areas FilmLA serves. Real data from FilmLA Research releases. Sound-stage work is not included.</p>
+
+      <figure class="card">
+        <figcaption>On-location shoot days per quarter, Greater Los Angeles</figcaption>
+        <div class="chart-box tall"><canvas id="chart-quarterly" role="img"></canvas></div>
+      </figure>
+
+      <div class="grid-2">
+        <figure class="card">
+          <figcaption id="breakdown-title">Shoot days by category</figcaption>
+          <div class="chart-box"><canvas id="chart-breakdown" role="img"></canvas></div>
+          <p class="source" id="breakdown-source"></p>
+        </figure>
+        <div class="card stat-card">
+          <h3>Against the five-year average</h3>
+          <div id="five-year"></div>
+        </div>
+      </div>
+
+      <h3>Key takeaways</h3>
+      <ul class="takeaways" id="takeaways"></ul>
+
+      <details class="sources">
+        <summary>Source for each quarter</summary>
+        <ol id="quarter-sources"></ol>
+      </details>
+    </section>
+
+    <!-- Section 2 -->
+    <section id="journey" aria-labelledby="h-journey">
+      <h2 id="h-journey"><span class="num">2</span> The permit journey</h2>
+      <p class="lede">
+        How a City of Los Angeles location permit moves today, based on FilmLA's
+        <a href="https://filmla.com/get-a-film-permit/">Get a Film Permit</a> guide and its
+        <a href="https://info.filmla.com/area-requirements/area-requirements-city-of-los-angeles">City of Los Angeles area requirements</a>.
+        Items tagged <span class="tag tbc">to confirm</span> are typical but not published; confirm them with the Film Office.
+      </p>
+
+      <ol class="flow">
+        <li class="step">
+          <h3>Plan the location</h3>
+          <p>The production calls FilmLA before signing a location agreement. Production Planning is free.</p>
+          <p class="lead-time">Before any commitment</p>
+        </li>
+        <li class="step">
+          <h3>Insurance on file</h3>
+          <p>General liability (from $1M for motion filming) with the City and FilmLA as additional insured, submitted through the City's KwikComply system.</p>
+          <p class="lead-time">Needed before permit release</p>
+        </li>
+        <li class="step">
+          <h3>Apply in MyFilmLA</h3>
+          <p>The application stays in draft, and FilmLA cannot act on it, until the application fee ($931 for up to 5 locations over 7 days) is paid.</p>
+          <p class="lead-time">By 10 a.m., at least 3 full business days before the first shoot day. City parks need at least 4. Stunts, effects, gunfire, aerials and closures need more <span class="tag tbc">how much: to confirm</span></p>
+        </li>
+        <li class="step">
+          <h3>FilmLA review</h3>
+          <p>The permit applications team checks dates, hours, activities and areas against each approver's deadlines. An insurance specialist reviews coverage, and a production coordinator takes over the file.</p>
+          <p class="lead-time">Inside the 3-day window <span class="tag tbc">step durations: to confirm</span></p>
+        </li>
+        <li class="step step-branch">
+          <h3>Department sign-offs, as needed</h3>
+          <ul class="depts">
+            <li><strong>LAFD:</strong> Spot Check, or an assigned Fire Safety Officer. Changes close at 2 p.m. on the last business day before the shoot.</li>
+            <li><strong>LAPD:</strong> off-duty or retired officers, depending on the location and activity.</li>
+            <li><strong>LADOT:</strong> "Temporary No Parking" posting. Needs 3 full working days.</li>
+            <li><strong>Recreation &amp; Parks:</strong> park reservations. Needs at least 4 business days.</li>
+            <li><strong>Neighborhood notification:</strong> FilmLA notifies residents. Needs 3 days. A filming survey may be required, for example for filming outside 7 a.m.–10 p.m. on weekdays or 9 a.m.–10 p.m. on weekends.</li>
+          </ul>
+          <p class="lead-time">Run in parallel or in sequence? <span class="tag tbc">to confirm</span></p>
+        </li>
+        <li class="step">
+          <h3>Pay final charges</h3>
+          <p>Department fees (such as the LAFD Spot Check at $285 or Parks at $450 a day) are invoiced in MyFilmLA. LAPD officers and parking posting are paid to the provider directly.</p>
+          <p class="lead-time">By 6 p.m. on the business day before the first shoot day</p>
+        </li>
+        <li class="step step-end">
+          <h3>Permit issued</h3>
+          <p>A physical copy of the permit must be kept on site.</p>
+        </li>
+      </ol>
+
+      <h3>Likely friction points</h3>
+      <div class="friction-grid">
+        <div class="friction">
+          <h4>Several department sign-offs</h4>
+          <p>Timestamps for each department would show which sign-off is usually the last one cleared, and whether reviews wait on each other when they could run in parallel.</p>
+        </div>
+        <div class="friction">
+          <h4>Short-notice changes</h4>
+          <p>Logging every change against the 3-day, 10 a.m. and 2 p.m. deadlines would show how often a late change restarts a review, and for which departments.</p>
+        </div>
+        <div class="friction">
+          <h4>Neighborhood conditions</h4>
+          <p>Tracking surveys, special conditions and denials by area would show where neighborhood rules add the most days and cost, so the City can check those rules are still needed.</p>
+        </div>
+        <div class="friction">
+          <h4>Stacked fees and parking</h4>
+          <p>Totaling each permit's fees, including those paid to providers directly, would show the real cost per shoot day, and how much harder it is for small productions than for large ones.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3 -->
+    <section id="tracker" aria-labelledby="h-tracker">
+      <h2 id="h-tracker"><span class="num">3</span> Turnaround tracker</h2>
+
+      <h3 class="sub">a) Real data: West Hollywood film permits</h3>
+      <p class="lede">
+        West Hollywood publishes its film permits as open data. This is proof that permit-level publishing is practical.
+        <span id="weho-meta"></span>
+      </p>
+
+      <div class="grid-2">
+        <figure class="card">
+          <figcaption>West Hollywood film permits per year</figcaption>
+          <div class="chart-box"><canvas id="chart-weho-years" role="img"></canvas></div>
+          <p class="note" id="weho-years-note"></p>
+        </figure>
+        <figure class="card">
+          <figcaption>Permits by category, all years</figcaption>
+          <div class="chart-box"><canvas id="chart-weho-cats" role="img"></canvas></div>
+        </figure>
+      </div>
+      <figure class="card">
+        <figcaption>Most-filmed streets in West Hollywood (permits listing that street)</figcaption>
+        <div class="chart-box"><canvas id="chart-weho-streets" role="img"></canvas></div>
+        <p class="note">The street is taken from the <code>address</code> field. Entries without a street number, such as "All Commercial Areas", are left out.</p>
+      </figure>
+      <details class="sources">
+        <summary>How the raw categories were grouped</summary>
+        <p>The dataset's <code>category</code> field has many free-text spellings. They are grouped as follows (raw label: permit count).</p>
+        <div id="weho-mapping" class="mapping"></div>
+      </details>
+
+      <h3 class="sub">b) What LA could track</h3>
+      <div class="synthetic-zone">
+        <p class="banner" role="note">
+          <strong>Synthetic data for illustration.</strong> The City of LA does not currently publish permit-level timing data.
+        </p>
+        <p class="lede" id="syn-meta"></p>
+
+        <div class="kpis" id="kpis"></div>
+
+        <figure class="card">
+          <figcaption>Median review days by department (synthetic)</figcaption>
+          <div class="chart-box"><canvas id="chart-depts" role="img"></canvas></div>
+        </figure>
+
+        <div class="card">
+          <h3 class="table-title">Open permits (synthetic)</h3>
+          <div class="filters">
+            <label>Category
+              <select id="filter-category"><option value="">All</option></select>
+            </label>
+            <label>Status
+              <select id="filter-status">
+                <option value="">All open</option>
+                <option value="overdue">Overdue</option>
+                <option value="in_review">In review, on time</option>
+              </select>
+            </label>
+            <span class="count" id="table-count" aria-live="polite"></span>
+          </div>
+          <div class="table-scroll">
+            <table id="open-table">
+              <thead>
+                <tr>
+                  <th scope="col" data-key="permit_id"><button type="button">Permit</button></th>
+                  <th scope="col" data-key="category"><button type="button">Category</button></th>
+                  <th scope="col" data-key="submitted"><button type="button">Submitted</button></th>
+                  <th scope="col" data-key="age" class="numeric"><button type="button">Days open</button></th>
+                  <th scope="col" data-key="target_days" class="numeric"><button type="button">Target</button></th>
+                  <th scope="col" data-key="waiting"><button type="button">Waiting on</button></th>
+                  <th scope="col" data-key="status"><button type="button">Status</button></th>
+                </tr>
+              </thead>
+              <tbody></tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+
+      <h3>Data the Film Office would need</h3>
+      <p>The tracker above needs only a few fields for each permit. In plain language, the ask is:</p>
+      <ol class="ask">
+        <li><strong>A permit ID and production category</strong> for every application, so trends can be split by type of shoot.</li>
+        <li><strong>The date and time each application was submitted and paid for</strong>, so the clock starts in the same place for everyone.</li>
+        <li><strong>When each department started and finished its review</strong> (LAFD, LAPD, LADOT, Recreation &amp; Parks, notification), so the slowest step can be seen.</li>
+        <li><strong>The target turnaround for each permit</strong>, set from the published lead times and the activities requested.</li>
+        <li><strong>The date the permit was issued, and its current status</strong>, so overdue permits show up while there is still time to act.</li>
+        <li><strong>Every change and its reason</strong>, so the cost of short-notice changes can be measured.</li>
+      </ol>
+      <p>None of this needs personal data. The aggregate figures could be published as open data, as West Hollywood already does.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p class="disclaimer">Independent prototype by Aditya Iyer. Not affiliated with or endorsed by the City of Los Angeles or FilmLA.</p>
+      <h2>Data sources</h2>
+      <ul>
+        <li><a href="https://filmla.com/research/">FilmLA Research quarterly reports</a> (each quarter is linked in Section 1)</li>
+        <li><a href="https://filmla.com/get-a-film-permit/">FilmLA: Get a Film Permit</a></li>
+        <li><a href="https://info.filmla.com/area-requirements/area-requirements-city-of-los-angeles">FilmLA Knowledge Base: Area Requirements, City of Los Angeles</a></li>
+        <li><a href="https://data.weho.org/d/xd5y-dzvf">City of West Hollywood: WeHo Filming Activity</a> (public domain, CC0 1.0)</li>
+        <li><a href="https://www.thewrap.com/industry-news/public-policy-legal/nithya-raman-los-angeles-film-production-decline/">TheWrap: LA's Next Mayor Nithya Raman Has Work to Do to Reverse Filming Decline</a></li>
+        <li>Synthetic permit data: generated by <code>scripts/generate_synthetic.py</code> in this project's repository</li>
+      </ul>
+      <p class="contact">
+        <a href="https://github.com/asiyerr">github.com/asiyerr</a> ·
+        <a href="mailto:adi@asiyer.xyz">adi@asiyer.xyz</a>
+      </p>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.6.3/dist/chart.umd.min.js"
+          integrity="sha384-15+MaZPOQzB6LgzespevqKOM2SRE6r5627BhWsFOtm0OQQS0adbw35Gsmt3mxPVE"
+          crossorigin="anonymous"></script>
+  <script src="data/data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
