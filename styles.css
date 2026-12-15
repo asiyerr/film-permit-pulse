@@ -97,7 +97,6 @@ h4 { margin: 0 0 0.35rem; font-size: 1rem; }
 .delta { font-weight: 600; }
 .delta.down { color: var(--bad); }
 .delta.up { color: var(--accent); }
-.summary .context { color: var(--ink-soft); font-size: 0.95rem; margin: 1rem 0 0; max-width: 72ch; }
 
 /* Sticky section bar */
 .section-bar { position: sticky; top: 0; z-index: 10; background: rgba(255, 255, 255, 0.96); border-bottom: 1px solid var(--line); }
